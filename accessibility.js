@@ -10,8 +10,10 @@
   contrast.addEventListener('click',()=>setContrast(contrast.getAttribute('aria-pressed')!=='true'));
   doc.getElementById('workshop-reset').addEventListener('click',()=>{setSize('normal');setContrast(false);});
   // Ensure visual and assistive-technology state stay synchronized.
-  const mobile=doc.getElementById('mobile-menu'), menuButton=doc.getElementById('mobile-menu-button');
-  if(mobile&&menuButton){const sync=()=>menuButton.setAttribute('aria-expanded',String(!mobile.classList.contains('hidden')));new MutationObserver(sync).observe(mobile,{attributes:true,attributeFilter:['class']});sync();}
+  const menu=doc.querySelector('.display-menu'), summary=menu.querySelector('summary');
+  menu.addEventListener('keydown',event=>{if(event.key==='Escape'&&menu.open){event.preventDefault();event.stopPropagation();menu.open=false;summary.focus();}});
+  doc.addEventListener('click',event=>{if(menu.open&&!menu.contains(event.target))menu.open=false;});
+  doc.addEventListener('focusin',event=>{if(menu.open&&!menu.contains(event.target))menu.open=false;});
   for(const btn of doc.querySelectorAll('.read-more-btn')){
     const drawer=doc.getElementById(btn.getAttribute('aria-controls'));if(!drawer)continue;
     const sync=()=>btn.setAttribute('aria-expanded',String(drawer.classList.contains('max-h-screen')));

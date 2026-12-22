@@ -104,18 +104,44 @@
 
   <!-- Header -->
   <!-- Header and Navigation -->
-  <header class="bg-white/90 backdrop-blur-lg sticky top-0 z-40 border-b border-slate-200">
-    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-center h-20">
-        <!-- Title -->
-        <div class="flex items-center space-x-4">
-          <img src="appsicon.png" alt="App Menu Icon" class="h-10 w-10">
-          <p class="text-lg font-semibold text-slate-900">Parent Resources</p>
-        </div>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="index.html">
+        <img src="appsicon.png" alt="" width="40" height="40">
+        <span>Workshop</span>
+      </a>
+      <nav class="site-nav" aria-label="Workshop pages">
+        <a href="index.html">Home</a>
+        <a href="switches.html">Switch and Tap</a>
+        <a href="parentresources.html" aria-current="page">Parent Resources</a>
+      </nav>
+      <div class="site-actions">
+        
+        <details class="display-menu">
+          <summary>
+            <span class="display-symbol" aria-hidden="true">Aa</span>
+            <span>Accessibility</span>
+            <span class="display-chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="display-panel">
+            <h2>Display preferences</h2>
+            <div class="display-row">
+              <label for="workshop-size">Text size</label>
+              <select id="workshop-size">
+                <option value="normal">Standard (100%)</option>
+                <option value="large">Large (125%)</option>
+                <option value="larger">Extra large (150%)</option>
+              </select>
+            </div>
+            <button id="workshop-contrast" class="display-toggle" type="button" aria-pressed="false">
+              <span>High contrast</span><span class="display-switch" aria-hidden="true"></span>
+            </button>
+            <button id="workshop-reset" class="display-reset" type="button">Reset to defaults</button>
+          </div>
+        </details>
       </div>
     </div>
   </header>
-<aside class="workshop-access" aria-label="Accessibility and site navigation"><nav aria-label="Workshop pages"><a href="index.html">Home</a><a href="switches.html">Switch and Tap</a><a href="parentresources.html" aria-current="page">Parent Resources</a></nav><div class="workshop-controls"><label for="workshop-size">Text size</label><select id="workshop-size"><option value="normal">Standard (100%)</option><option value="large">Large (125%)</option><option value="larger">Extra large (150%)</option></select><button id="workshop-contrast" type="button" aria-pressed="false">High contrast</button><button id="workshop-reset" type="button">Reset display</button></div></aside>
 
   <main id="main-content" tabindex="-1" class="container mx-auto px-4 sm:px-6 lg:px-8 py-12 max-w-6xl">
 
