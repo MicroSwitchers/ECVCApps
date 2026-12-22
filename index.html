@@ -131,6 +131,17 @@
   </style>
   <link rel="stylesheet" href="./accessibility.css">
   <link rel="stylesheet" href="./workshop-theme.css?v=visual5">
+<style>
+#cradle-gallery { position:relative; touch-action:pan-y pinch-zoom; }
+#cradle-gallery img.clickable-img { width:100%; height:100%; object-position:center; touch-action:pan-y pinch-zoom; }
+#cradle-gallery img[hidden] { display:none; }
+#cradle-gallery button { position:absolute; top:50%; transform:translateY(-50%); display:grid; place-items:center; width:46px; height:46px; border:1px solid #8493ab; border-radius:50%; background:#fff; color:#174a83; box-shadow:0 2px 6px #0004; }
+#cradle-gallery button:first-of-type { left:10px; }
+#cradle-gallery button:last-of-type { right:10px; }
+#cradle-gallery button:hover { background:#dfedff; }
+#cradle-gallery button:focus-visible { outline:3px solid #ffde32 !important; box-shadow:0 0 0 7px #101828 !important; }
+#cradle-gallery [role=status] { position:absolute; bottom:.6rem; left:50%; transform:translateX(-50%); background:#111827; color:white; border:1px solid white; border-radius:2rem; padding:.2rem .85rem; font-weight:600; font-size:.95rem; pointer-events:none; }
+</style>
 </head>
 
 <body class="text-slate-800 antialiased selection:bg-blue-100 selection:text-blue-900">
@@ -720,16 +731,12 @@
         <!-- 3D Printed Tobii Cradle -->
         <div
           class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col" data-preview="cradle">
-          <div
-            class="h-64 w-full flex gap-2 p-2 border-b border-slate-200 bg-gradient-to-br from-indigo-50 via-purple-50 to-indigo-100">
-            <img
-              class="h-full w-1/2 object-cover object-center rounded-lg clickable-img border border-slate-300 cursor-pointer"
-              src="tcradle1.jpg" alt="3D printed cradle for Tobii Eye Tracker 5, view one"
-              onerror="this.onerror=null;this.src='https://placehold.co/400x600/e0e7ff/6366f1?text=tcradle1.jpg';">
-            <img
-              class="h-full w-1/2 object-cover object-center rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
-              src="tcradle2.jpg" alt="3D printed cradle for Tobii Eye Tracker 5, view two"
-              onerror="this.onerror=null;this.src='https://placehold.co/400x600/e0e7ff/6366f1?text=tcradle2.jpg';">
+          <div id="cradle-gallery" role="group" aria-label="Tobii Eye Tracker 5 cradle photos" aria-roledescription="carousel">
+            <img class="clickable-img" src="tcradle1.jpg" alt="Dark grey cradle holding the Tobii Eye Tracker 5 beneath a laptop screen">
+            <img class="clickable-img" src="tcradle2.jpg" alt="Side view of the turquoise cradle supporting the eye tracker above the keyboard" hidden>
+            <button type="button" aria-label="Previous cradle photo"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <button type="button" aria-label="Next cradle photo"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 5l7 7-7 7"/></svg></button>
+            <span role="status" aria-atomic="true">1 of 2</span>
           </div>
           <div class="p-6 flex-grow flex flex-col">
             <div class="flex-grow">
@@ -1389,6 +1396,47 @@
     });
   </script>
 <script src="./accessibility.js"></script>
+<script>
+(() => {
+  const gallery=document.getElementById('cradle-gallery');
+  const photos=[...gallery.querySelectorAll('img')];
+  const status=gallery.querySelector('[role=status]');
+  let current=0, start=null, swiped=false;
+  function change(step) {
+    const focused=document.activeElement===photos[current];
+    photos[current].hidden=true;
+    current=(current+step+photos.length)%photos.length;
+    photos[current].hidden=false;
+    status.textContent=(current+1)+' of '+photos.length;
+    if(focused) photos[current].focus({preventScroll:true});
+  }
+  gallery.querySelectorAll('button').forEach((button,i)=>button.addEventListener('click',()=>change(i?1:-1)));
+  gallery.addEventListener('keydown',event=>{
+    if(event.key==='ArrowLeft'||event.key==='ArrowRight'){
+      event.preventDefault();
+      change(event.key==='ArrowLeft'?-1:1);
+    }
+  });
+  gallery.addEventListener('pointerdown',e=>{
+    swiped=false;
+    start=e.isPrimary && e.pointerType!=='mouse' && e.target.tagName==='IMG' ? e : null;
+  });
+  gallery.addEventListener('pointercancel',()=>{start=null});
+  gallery.addEventListener('pointerup',e=>{
+    if(!start||e.pointerId!==start.pointerId)return;
+    const dx=e.clientX-start.clientX, dy=e.clientY-start.clientY;
+    start=null;
+    if(Math.abs(dx)>40 && Math.abs(dx)>Math.abs(dy)*1.5){
+      swiped=true;
+      change(dx<0?1:-1);
+    }
+  });
+  gallery.addEventListener('click',e=>{
+    if(swiped && e.detail) {e.stopPropagation();e.preventDefault();}
+    swiped=false;
+  },true);
+})();
+</script>
 </body>
 
 </html>
