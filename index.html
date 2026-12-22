@@ -192,6 +192,42 @@ main [data-group] .card-hover-effect ul[aria-label="Tags"] span { border-radius:
  main [data-preview="sensory"] img:first-child { --focus:92% center; }
 }
 </style>
+<style>
+/* Default palette. The independent high-contrast theme keeps its own colours. */
+html:not([data-workshop-contrast="high"]) {
+  --canvas:#e6edf6; --surface:#fff; --ink:#0a1930; --muted:#233853;
+  --line:#788ba3; --workshop-focus:#003b91;
+}
+html:not([data-workshop-contrast="high"]) body {
+  --card-edge:#74869d; --copy:#1e3049;
+}
+html:not([data-workshop-contrast="high"]) .site-header { border-color:#96a9c2; }
+html:not([data-workshop-contrast="high"]) .site-nav a { color:#132844; }
+html:not([data-workshop-contrast="high"]) .display-menu summary { background:#e2ecfc; border-color:#617ba3; color:#102e5a; }
+html:not([data-workshop-contrast="high"]) .display-menu summary:hover { background:#ccdefa; }
+html:not([data-workshop-contrast="high"]) .display-panel { border-color:#71859e; }
+html:not([data-workshop-contrast="high"]) .display-panel .display-toggle { border-color:#aab9cd; }
+html:not([data-workshop-contrast="high"]) .display-panel .display-reset { border:1px solid #617ba3; color:#123e79; }
+html:not([data-workshop-contrast="high"]) main .hero-gradient .mt-12 { background:#dfebff; border-color:#819ac1; color:#112e60; }
+html:not([data-workshop-contrast="high"]) main .resource-group { --edge:#5276ac; --tone:#103f89; }
+html:not([data-workshop-contrast="high"]) main .resource-group:nth-child(2) { --edge:#8160a8; --tone:#54298a; }
+html:not([data-workshop-contrast="high"]) main .resource-group:nth-child(3) { --edge:#387e78; --tone:#005850; }
+html:not([data-workshop-contrast="high"]) main .resource-group a { box-shadow:0 2px 3px #10274812; color:#101f36; }
+html:not([data-workshop-contrast="high"]) main > section[data-group] { border-top:2px solid #869ab4; }
+html:not([data-workshop-contrast="high"]) main > section[data-group] h2 svg { color:white; background:var(--action); }
+html:not([data-workshop-contrast="high"]) main [data-group="play"] { --wash:#d9e9ff; --tone:#103d77; }
+html:not([data-workshop-contrast="high"]) main [data-group="access"] { --wash:#eaddff; --tone:#492477; }
+html:not([data-workshop-contrast="high"]) main [data-group="tools"] { --wash:#c8f1e8; --tone:#004d45; }
+html:not([data-workshop-contrast="high"]) main > section[id] .card-hover-effect {
+  border-color:var(--card-edge); box-shadow:0 3px 5px #11284a10,0 7px 18px #11284a0a;
+}
+html:not([data-workshop-contrast="high"]) main > section[id] .card-hover-effect:focus-within { border-color:var(--action); }
+html:not([data-workshop-contrast="high"]) main :is(.hero-gradient,[data-preview],#about) :is(.text-slate-700,.text-slate-600,.app-details) { color:var(--copy); }
+html:not([data-workshop-contrast="high"]) main [data-preview] a[aria-label^="View source"] { color:#153f76; }
+html:not([data-workshop-contrast="high"]) main [data-preview] :is(.bg-slate-50,.bg-blue-50) { border-color:#a4b5ca; }
+html:not([data-workshop-contrast="high"]) footer .text-slate-400 { color:#e0e8f2; }
+html:not([data-workshop-contrast="high"]) footer a.text-blue-400 { color:#a9d5ff; }
+</style>
 </head>
 
 <body class="text-slate-800 antialiased selection:bg-blue-100 selection:text-blue-900">
