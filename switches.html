@@ -111,9 +111,11 @@
       font-family: 'Outfit', sans-serif;
     }
   </style>
+  <link rel="stylesheet" href="./accessibility.css">
 </head>
 
 <body class="text-slate-800 antialiased selection:bg-rose-100 selection:text-rose-900">
+<a class="skip-to-content" href="#main-content">Skip to main content</a>
 
   <!-- Header and Navigation -->
   <header class="bg-white/90 backdrop-blur-lg sticky top-0 z-40 border-b border-slate-200">
@@ -123,7 +125,7 @@
         <div class="flex items-center space-x-4">
           <img src="appsicon.png" alt="App Menu Icon" class="h-10 w-10">
           <div>
-            <h2 class="text-lg font-semibold text-slate-900">Workshop</h2>
+            <p class="text-lg font-semibold text-slate-900">Workshop</p>
             <p class="text-sm text-slate-500">Switch Adaptation</p>
           </div>
         </div>
@@ -140,8 +142,10 @@
       </div>
     </div>
   </header>
+<aside class="workshop-access" aria-label="Accessibility and site navigation"><nav aria-label="Workshop pages"><a href="index.html">Home</a><a href="switches.html" aria-current="page">Switch and Tap</a><a href="parentresources.html">Parent Resources</a></nav><div class="workshop-controls"><label for="workshop-size">Text size</label><select id="workshop-size"><option value="normal">Standard (100%)</option><option value="large">Large (125%)</option><option value="larger">Extra large (150%)</option></select><button id="workshop-contrast" type="button" aria-pressed="false">High contrast</button><button id="workshop-reset" type="button">Reset display</button></div></aside>
 
-  <main class="container mx-auto px-4 sm:px-6 lg:px-8 py-12 max-w-6xl">
+  <main id="main-content" tabindex="-1" class="container mx-auto px-4 sm:px-6 lg:px-8 py-12 max-w-6xl">
+
 
     <!-- Hero Section -->
     <section class="hero-gradient rounded-3xl p-8 md:p-12 mb-12">
@@ -155,6 +159,7 @@
         <div class="w-24 h-1 bg-gradient-to-r from-rose-400 via-pink-500 to-fuchsia-500 mx-auto rounded-full"></div>
       </div>
     </section>
+<nav class="workshop-jumps" aria-labelledby="jump-title"><h2 id="jump-title">On this page</h2><ul><li><a href="#adapted-single-switches">Adapted Single Switches</a></li><li><a href="#single-switch-apps">Single Switch Apps</a></li><li><a href="#single-tap-apps">Single Tap Screen Apps</a></li><li><a href="#microcontroller-devices">Microcontroller Switch Devices</a></li></ul></nav>
 
     <!-- Introduction Section -->
     <section class="max-w-4xl mx-auto mb-12">
@@ -172,7 +177,7 @@
     <!-- Adapted Single Switches Section -->
     <section id="adapted-single-switches" class="py-12">
       <div class="text-center mb-12">
-        <h3 class="text-3xl font-bold text-slate-900 mb-4">Adapted Single Switches</h3>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Adapted Single Switches</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-rose-400 via-pink-500 to-fuchsia-500 mx-auto rounded-full"></div>
         <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Hardware and software tools for single switch
           interaction</p>
@@ -215,7 +220,7 @@
             <!-- Prev Button -->
             <button onclick="scrollAlligator(-1)"
               class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white text-rose-600 p-2 rounded-full shadow-lg transition-all focus:outline-none focus:ring-2 focus:ring-rose-500 opacity-0 group-hover:opacity-100 z-10"
-              aria-label="Scroll left">
+              aria-label="Alligator Switch gallery: scroll left">
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
                 stroke="currentColor" class="w-6 h-6">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
@@ -225,7 +230,7 @@
             <!-- Next Button -->
             <button onclick="scrollAlligator(1)"
               class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white text-rose-600 p-2 rounded-full shadow-lg transition-all focus:outline-none focus:ring-2 focus:ring-rose-500 opacity-0 group-hover:opacity-100 z-10"
-              aria-label="Scroll right">
+              aria-label="Alligator Switch gallery: scroll right">
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
                 stroke="currentColor" class="w-6 h-6">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
@@ -341,7 +346,7 @@
     <section id="single-switch-apps" class="py-12">
       <div class="section-divider"></div>
       <div class="text-center mb-12">
-        <h3 class="text-3xl font-bold text-slate-900 mb-4">Single Switch Apps</h3>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Single Switch Apps</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-purple-400 via-violet-500 to-purple-600 mx-auto rounded-full"></div>
         <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Engaging cause-and-effect applications for single
           switch users</p>
@@ -453,7 +458,7 @@
     <section id="single-tap-apps" class="py-12">
       <div class="section-divider"></div>
       <div class="text-center mb-12">
-        <h3 class="text-3xl font-bold text-slate-900 mb-4">Single Tap Screen Apps</h3>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Single Tap Screen Apps</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-cyan-400 via-teal-500 to-emerald-500 mx-auto rounded-full"></div>
         <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Especially designed to detect light touch on a touch screen device, but can also be activated by single switch access</p>
       </div>
@@ -571,7 +576,7 @@
             <!-- Prev Button -->
             <button onclick="scrollTapDeck(-1)"
               class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white text-teal-600 p-2 rounded-full shadow-lg transition-all focus:outline-none focus:ring-2 focus:ring-teal-500 opacity-0 group-hover:opacity-100 z-10"
-              aria-label="Scroll left">
+              aria-label="TapDeck gallery: scroll left">
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
                 stroke="currentColor" class="w-6 h-6">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
@@ -581,7 +586,7 @@
             <!-- Next Button -->
             <button onclick="scrollTapDeck(1)"
               class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white text-teal-600 p-2 rounded-full shadow-lg transition-all focus:outline-none focus:ring-2 focus:ring-teal-500 opacity-0 group-hover:opacity-100 z-10"
-              aria-label="Scroll right">
+              aria-label="TapDeck gallery: scroll right">
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
                 stroke="currentColor" class="w-6 h-6">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
@@ -604,7 +609,7 @@
               <p class="text-slate-700 mb-4 leading-relaxed">
                 A customisable large button app with up to 4 colourful buttons that can speak phrases or play recorded audio when tapped. Buttons can be repositioned, resized, and colour-coded. Each button supports up to 3 rotating phrases with text-to-speech or your own voice recordings. Includes haptic and auditory feedback options, activation cooldown settings, and full-screen mode. Perfect for simple communication, choice-making, or as a cause and effect activity.
               </p>
-              <p class="mt-4 mb-6"><a href="https://github.com/MicroSwitchers/touchdeckapp" target="_blank" rel="noopener noreferrer" class="text-indigo-600 hover:text-indigo-800 hover:underline font-semibold flex items-center gap-1"><svg class="w-4 h-4" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>Get the HTML5 Code on Git Hub</a></p>
+              <p class="mt-4 mb-6"><a href="https://github.com/MicroSwitchers/touchdeckapp" target="_blank" rel="noopener noreferrer" class="text-indigo-600 hover:text-indigo-800 hover:underline font-semibold flex items-center gap-1" aria-label="View source code for touchdeckapp on GitHub"><svg class="w-4 h-4" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>Get the HTML5 Code on Git Hub</a></p>
             </div>
             <a href="https://microswitchers.github.io/touchdeckapp/"
               class="mt-4 inline-block bg-teal-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-teal-700 transition-colors text-center">Use
@@ -618,7 +623,7 @@
     <section id="microcontroller-devices" class="py-12">
       <div class="section-divider"></div>
       <div class="text-center mb-12">
-        <h3 class="text-3xl font-bold text-slate-900 mb-4">Microcontroller Switch Devices</h3>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Microcontroller Switch Devices</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-orange-400 via-amber-500 to-yellow-500 mx-auto rounded-full"></div>
         <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Hardware solutions for enhanced switch accessibility and
           interaction</p>
@@ -741,7 +746,7 @@
   </footer>
 
   <!-- Back-to-Top Button -->
-  <button id="back-to-top"
+  <button id="back-to-top" aria-label="Back to top"
     class="hidden fixed bottom-6 right-6 bg-rose-600 text-white p-3 rounded-full shadow-lg hover:bg-rose-700 transition-all duration-300 z-50">
     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"
       class="w-6 h-6">
@@ -750,10 +755,10 @@
   </button>
 
   <!-- Image Modal -->
-  <div id="image-modal"
+  <div id="image-modal" role="dialog" aria-modal="true" aria-label="Enlarged project image" hidden
     class="hidden fixed top-0 left-0 z-50 w-full h-full bg-black/80 flex items-center justify-center">
-    <span id="close-modal" class="absolute top-6 right-8 text-white text-5xl font-bold cursor-pointer">&times;</span>
-    <img id="modal-image" class="max-w-[90%] max-h-[90%]">
+    <button type="button" id="close-modal" class="absolute top-6 right-8 text-white text-5xl font-bold cursor-pointer">Close image</button>
+    <img id="modal-image" alt="" class="max-w-[90%] max-h-[90%]">
   </div>
 
   <script>
@@ -829,6 +834,7 @@
       }
     }
   </script>
+<script src="./accessibility.js"></script>
 </body>
 
 </html>

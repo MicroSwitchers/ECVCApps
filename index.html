@@ -129,9 +129,11 @@
       font-family: 'Outfit', sans-serif;
     }
   </style>
+  <link rel="stylesheet" href="./accessibility.css">
 </head>
 
 <body class="text-slate-800 antialiased selection:bg-blue-100 selection:text-blue-900">
+<a class="skip-to-content" href="#main-content">Skip to main content</a>
 
   <!-- Header and Navigation -->
   <header class="bg-white/90 backdrop-blur-lg sticky top-0 z-40 border-b border-slate-200">
@@ -141,7 +143,7 @@
         <div class="flex items-center space-x-4">
           <img src="appsicon.png" alt="App Menu Icon" class="h-10 w-10">
           <div>
-            <h2 class="text-lg font-semibold text-slate-900">Workshop</h2>
+            <p class="text-lg font-semibold text-slate-900">Workshop</p>
           </div>
         </div>
         <!-- Desktop Navigation -->
@@ -176,7 +178,7 @@
         </nav>
         <!-- Mobile Menu Button -->
         <div class="xl:hidden">
-          <button id="mobile-menu-button" class="p-2 rounded-md text-slate-500 hover:bg-slate-100">
+          <button id="mobile-menu-button" aria-label="Navigation menu" aria-controls="mobile-menu" aria-expanded="false" class="p-2 rounded-md text-slate-500 hover:bg-slate-100">
             <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
               stroke="currentColor">
               <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
@@ -215,9 +217,11 @@
       </div>
     </div>
   </header>
+<aside class="workshop-access" aria-label="Accessibility and site navigation"><nav aria-label="Workshop pages"><a href="index.html" aria-current="page">Home</a><a href="switches.html">Switch and Tap</a><a href="parentresources.html">Parent Resources</a></nav><div class="workshop-controls"><label for="workshop-size">Text size</label><select id="workshop-size"><option value="normal">Standard (100%)</option><option value="large">Large (125%)</option><option value="larger">Extra large (150%)</option></select><button id="workshop-contrast" type="button" aria-pressed="false">High contrast</button><button id="workshop-reset" type="button">Reset display</button></div></aside>
 
   <!-- Main Content -->
-  <main class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+  <main id="main-content" tabindex="-1" class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+
 
     <!-- Hero Section -->
     <section
@@ -283,6 +287,7 @@
         </div>
       </div>
     </section>
+<nav class="workshop-jumps" aria-labelledby="jump-title"><h2 id="jump-title">On this page</h2><ul><li><a href="#about">The Workshop</a></li><li><a href="#gaze-tracking">Image Assessment, AAC and Gaze Tracking</a></li><li><a href="#braille">Braille Apps</a></li><li><a href="#switch-adaptation">Switch Adaptation</a></li><li><a href="#literacy-tools">Literacy Tools</a></li><li><a href="#assistive-devices">Assistive Devices</a></li><li><a href="#calculator-apps">Calculator Apps</a></li><li><a href="#experimental-projects">Experimental Projects</a></li></ul></nav>
 
     <!-- About Section -->
     <section id="about" class="py-16 lg:py-20">
@@ -308,7 +313,7 @@
     <!-- Image Assessment, AAC and Gaze Tracking Section -->
     <section id="gaze-tracking" class="py-12">
       <div class="text-center mb-12">
-        <h3 class="text-3xl font-bold text-slate-900 mb-4">Image Assessment, AAC and Gaze Tracking</h3>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Image Assessment, AAC and Gaze Tracking</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-indigo-400 via-indigo-500 to-purple-500 mx-auto rounded-full"></div>
         <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Tools designed for use with gaze tracking hardware and
           visual assessment</p>
@@ -354,7 +359,7 @@
                 </ul>
                 <p class="mt-4 mb-2"><a href="https://github.com/MicroSwitchers/ACCVisualSandbox" target="_blank"
                     rel="noopener noreferrer"
-                    class="text-indigo-600 hover:text-indigo-800 hover:underline font-semibold flex items-center gap-1"><svg
+                    class="text-indigo-600 hover:text-indigo-800 hover:underline font-semibold flex items-center gap-1" aria-label="View source code for ACCVisualSandbox on GitHub"><svg
                       class="w-4 h-4" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24">
                       <path fill-rule="evenodd" clip-rule="evenodd"
                         d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
@@ -503,7 +508,7 @@
     <!-- Braille Section -->
     <section id="braille" class="py-12">
       <div class="text-center mb-12">
-        <h3 class="text-3xl font-bold text-slate-900 mb-4">Braille Apps</h3>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Braille Apps</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-teal-400 via-emerald-500 to-green-500 mx-auto rounded-full"></div>
         <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Interactive tools for visual Braille learning and
           practice</p>
@@ -603,7 +608,7 @@
                 aria-expanded="false" aria-controls="desc-sixkey">Read More</button>
               <p class="mt-4 mb-6"><a href="https://github.com/MicroSwitchers/sixkey" target="_blank"
                   rel="noopener noreferrer"
-                  class="text-indigo-600 hover:text-indigo-800 hover:underline font-semibold flex items-center gap-1"><svg
+                  class="text-indigo-600 hover:text-indigo-800 hover:underline font-semibold flex items-center gap-1" aria-label="View source code for sixkey on GitHub"><svg
                     class="w-4 h-4" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24">
                     <path fill-rule="evenodd" clip-rule="evenodd"
                       d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
@@ -666,7 +671,7 @@
     <!-- Switch Adaptation Section - Link to Subpage -->
     <section id="switch-adaptation" class="py-12">
       <div class="text-center mb-12">
-        <h3 class="text-3xl font-bold text-slate-900 mb-4">Switch Adaptation</h3>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Switch Adaptation</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-rose-400 via-pink-500 to-fuchsia-500 mx-auto rounded-full"></div>
         <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Hardware, software, and microcontroller tools for
           single switch access</p>
@@ -763,7 +768,7 @@
     <section id="literacy-tools" class="py-12">
       <div class="section-divider"></div>
       <div class="text-center mb-12">
-        <h3 class="text-3xl font-bold text-slate-900 mb-4">Literacy Tools</h3>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Literacy Tools</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-emerald-400 via-teal-500 to-cyan-500 mx-auto rounded-full"></div>
         <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Tools to support literacy development and reading
           comprehension</p>
@@ -800,7 +805,7 @@
                 images.</p>
               <p class="mt-4 mb-6"><a href="https://github.com/MicroSwitchers/sfh" target="_blank"
                   rel="noopener noreferrer"
-                  class="text-indigo-600 hover:text-indigo-800 hover:underline font-semibold flex items-center gap-1"><svg
+                  class="text-indigo-600 hover:text-indigo-800 hover:underline font-semibold flex items-center gap-1" aria-label="View source code for sfh on GitHub"><svg
                     class="w-4 h-4" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24">
                     <path fill-rule="evenodd" clip-rule="evenodd"
                       d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
@@ -817,7 +822,7 @@
     <!-- Assistive Devices Section -->
     <section id="assistive-devices" class="py-12">
       <div class="text-center mb-12">
-        <h3 class="text-3xl font-bold text-slate-900 mb-4">Assistive Devices</h3>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Assistive Devices</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-emerald-400 via-green-500 to-lime-500 mx-auto rounded-full"></div>
         <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">simple assistive device apps that turn your phone or
           tablet into an assistive device</p>
@@ -849,7 +854,7 @@
                 can be arranged to illuminate translucent materials.</p>
               <p class="mt-4 mb-6"><a href="https://github.com/MicroSwitchers/GlowFrames" target="_blank"
                   rel="noopener noreferrer"
-                  class="text-indigo-600 hover:text-indigo-800 hover:underline font-semibold flex items-center gap-1"><svg
+                  class="text-indigo-600 hover:text-indigo-800 hover:underline font-semibold flex items-center gap-1" aria-label="View source code for GlowFrames on GitHub"><svg
                     class="w-4 h-4" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24">
                     <path fill-rule="evenodd" clip-rule="evenodd"
                       d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
@@ -869,7 +874,7 @@
     <!-- Calculator Apps Section -->
     <section id="calculator-apps" class="py-12">
       <div class="text-center mb-12">
-        <h3 class="text-3xl font-bold text-slate-900 mb-4">Calculator Apps</h3>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Calculator Apps</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-blue-400 via-blue-500 to-cyan-500 mx-auto rounded-full"></div>
         <p class="mt-4 text-lg text-slate-600 max-w-2xl mx-auto">Simple calculation tools to help with everyday field
           tasks</p>
@@ -970,7 +975,7 @@
     <!-- Experimental Projects Section -->
     <section id="experimental-projects" class="py-12">
       <div class="text-center mb-12">
-        <h3 class="text-3xl font-bold text-slate-900 mb-4">Experimental Projects</h3>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Experimental Projects</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-slate-400 via-gray-500 to-zinc-500 mx-auto rounded-full"></div>
         <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Early prototypes and concepts.</p>
       </div>
@@ -1000,7 +1005,7 @@
                   and some of the file management options offered in other AAC software. If you'd like to extend or
                   customize it, forking this open source project is recommended.</p>
                 <p><a href="https://github.com/MicroSwitchers/gridflowaac" target="_blank" rel="noopener noreferrer"
-                    class="text-indigo-600 hover:text-indigo-800 hover:underline font-semibold flex items-center gap-1"><svg
+                    class="text-indigo-600 hover:text-indigo-800 hover:underline font-semibold flex items-center gap-1" aria-label="View source code for gridflowaac on GitHub"><svg
                       class="w-4 h-4" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24">
                       <path fill-rule="evenodd" clip-rule="evenodd"
                         d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
@@ -1042,7 +1047,7 @@
                 <p>I have used it primarily to test assistive device microcontroller projects.</p>
                 <p><a href="https://github.com/MicroSwitchers/SwitchandButtonTester" target="_blank"
                     rel="noopener noreferrer"
-                    class="text-indigo-600 hover:text-indigo-800 hover:underline font-semibold flex items-center gap-1"><svg
+                    class="text-indigo-600 hover:text-indigo-800 hover:underline font-semibold flex items-center gap-1" aria-label="View source code for SwitchandButtonTester on GitHub"><svg
                       class="w-4 h-4" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24">
                       <path fill-rule="evenodd" clip-rule="evenodd"
                         d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
@@ -1154,7 +1159,7 @@
   </footer>
 
   <!-- Back-to-Top Button -->
-  <button id="back-to-top"
+  <button id="back-to-top" aria-label="Back to top"
     class="hidden fixed bottom-6 right-6 bg-blue-600 text-white p-3 rounded-full shadow-lg hover:bg-blue-700 transition-all duration-300 z-50">
     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"
       class="w-6 h-6">
@@ -1163,10 +1168,10 @@
   </button>
 
   <!-- Image Modal -->
-  <div id="image-modal"
+  <div id="image-modal" role="dialog" aria-modal="true" aria-label="Enlarged project image" hidden
     class="hidden fixed top-0 left-0 z-50 w-full h-full bg-black/80 flex items-center justify-center">
-    <span id="close-modal" class="absolute top-6 right-8 text-white text-5xl font-bold cursor-pointer">&times;</span>
-    <img id="modal-image" class="max-w-[90%] max-h-[90%]">
+    <button type="button" id="close-modal" class="absolute top-6 right-8 text-white text-5xl font-bold cursor-pointer">Close image</button>
+    <img id="modal-image" alt="" class="max-w-[90%] max-h-[90%]">
   </div>
 
   <script>
@@ -1308,6 +1313,7 @@
       deferredPrompt = null;
     });
   </script>
+<script src="./accessibility.js"></script>
 </body>
 
 </html>

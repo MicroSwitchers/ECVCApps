@@ -96,9 +96,11 @@
       scrollbar-width: none;
     }
   </style>
+  <link rel="stylesheet" href="./accessibility.css">
 </head>
 
 <body class="text-slate-800 antialiased selection:bg-blue-100 selection:text-blue-900">
+<a class="skip-to-content" href="#main-content">Skip to main content</a>
 
   <!-- Header -->
   <!-- Header and Navigation -->
@@ -108,13 +110,15 @@
         <!-- Title -->
         <div class="flex items-center space-x-4">
           <img src="appsicon.png" alt="App Menu Icon" class="h-10 w-10">
-          <h2 class="text-lg font-semibold text-slate-900">Parent Resources</h2>
+          <p class="text-lg font-semibold text-slate-900">Parent Resources</p>
         </div>
       </div>
     </div>
   </header>
+<aside class="workshop-access" aria-label="Accessibility and site navigation"><nav aria-label="Workshop pages"><a href="index.html">Home</a><a href="switches.html">Switch and Tap</a><a href="parentresources.html" aria-current="page">Parent Resources</a></nav><div class="workshop-controls"><label for="workshop-size">Text size</label><select id="workshop-size"><option value="normal">Standard (100%)</option><option value="large">Large (125%)</option><option value="larger">Extra large (150%)</option></select><button id="workshop-contrast" type="button" aria-pressed="false">High contrast</button><button id="workshop-reset" type="button">Reset display</button></div></aside>
 
-  <main class="container mx-auto px-4 sm:px-6 lg:px-8 py-12 max-w-6xl">
+  <main id="main-content" tabindex="-1" class="container mx-auto px-4 sm:px-6 lg:px-8 py-12 max-w-6xl">
+
 
     <!-- Hero Section -->
     <section class="hero-gradient rounded-3xl p-8 md:p-12 mb-12">
@@ -128,11 +132,12 @@
         <div class="w-24 h-1 bg-gradient-to-r from-blue-400 via-indigo-500 to-purple-500 mx-auto rounded-full"></div>
       </div>
     </section>
+<nav class="workshop-jumps" aria-labelledby="jump-title"><h2 id="jump-title">On this page</h2><ul><li><a href="#literacy-tools">Literacy Tools</a></li><li><a href="#adapted-single-switches">3D Printed Switch</a></li><li><a href="#single-tap-apps">Single Tap Screen Apps</a></li><li><a href="#single-switch-apps">Single Switch Apps</a></li><li><a href="#light-box">Light Box App</a></li><li><a href="#gaze-canvas">Gaze Tracking Canvas</a></li></ul></nav>
 
     <!-- Literacy Tools Section -->
     <section id="literacy-tools" class="py-12">
       <div class="text-center mb-12">
-        <h3 class="text-3xl font-bold text-slate-900 mb-4">Literacy Tools</h3>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Literacy Tools</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-emerald-400 via-teal-500 to-cyan-500 mx-auto rounded-full"></div>
         <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Tools to support literacy development and reading comprehension</p>
       </div>
@@ -221,7 +226,7 @@
     <!-- 3D Printed Switch Section -->
     <section id="adapted-single-switches" class="py-12">
       <div class="text-center mb-12">
-        <h3 class="text-3xl font-bold text-slate-900 mb-4">3D Printed Switch</h3>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">3D Printed Switch</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-rose-400 via-pink-500 to-fuchsia-500 mx-auto rounded-full"></div>
         <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">A 3D-printable access tool for single switch interaction</p>
       </div>
@@ -261,7 +266,7 @@
             <!-- Prev Button -->
             <button onclick="scrollAlligator(-1)"
               class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white text-rose-600 p-2 rounded-full shadow-lg transition-all focus:outline-none focus:ring-2 focus:ring-rose-500 opacity-0 group-hover:opacity-100 z-10"
-              aria-label="Scroll left">
+              aria-label="Alligator Switch gallery: scroll left">
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
                 stroke="currentColor" class="w-6 h-6">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
@@ -271,7 +276,7 @@
             <!-- Next Button -->
             <button onclick="scrollAlligator(1)"
               class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white text-rose-600 p-2 rounded-full shadow-lg transition-all focus:outline-none focus:ring-2 focus:ring-rose-500 opacity-0 group-hover:opacity-100 z-10"
-              aria-label="Scroll right">
+              aria-label="Alligator Switch gallery: scroll right">
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
                 stroke="currentColor" class="w-6 h-6">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
@@ -384,7 +389,7 @@
     <section id="single-tap-apps" class="py-12">
       <div class="section-divider"></div>
       <div class="text-center mb-12">
-        <h3 class="text-3xl font-bold text-slate-900 mb-4">Single Tap Screen Apps</h3>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Single Tap Screen Apps</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-cyan-400 via-teal-500 to-emerald-500 mx-auto rounded-full"></div>
         <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Especially designed to detect light touch on a touch screen device, but can also be activated by single switch access</p>
       </div>
@@ -467,7 +472,7 @@
     <section id="single-switch-apps" class="py-12">
       <div class="section-divider"></div>
       <div class="text-center mb-12">
-        <h3 class="text-3xl font-bold text-slate-900 mb-4">Single Switch Apps</h3>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Single Switch Apps</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-purple-400 via-violet-500 to-purple-600 mx-auto rounded-full"></div>
         <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Engaging cause-and-effect applications for single
           switch users</p>
@@ -579,7 +584,7 @@
     <section id="light-box" class="py-12">
       <div class="section-divider"></div>
       <div class="text-center mb-12">
-        <h3 class="text-3xl font-bold text-slate-900 mb-4">Light Box App</h3>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Light Box App</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-emerald-400 via-green-500 to-lime-500 mx-auto rounded-full"></div>
         <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Turn your phone or tablet into a light box</p>
       </div>
@@ -620,7 +625,7 @@
     <section id="gaze-canvas" class="py-12">
       <div class="section-divider"></div>
       <div class="text-center mb-12">
-        <h3 class="text-3xl font-bold text-slate-900 mb-4">Gaze Tracking Canvas</h3>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Gaze Tracking Canvas</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-indigo-400 via-purple-500 to-indigo-600 mx-auto rounded-full"></div>
         <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Visual target management for gaze tracking devices</p>
       </div>
@@ -739,7 +744,7 @@
   </footer>
 
   <!-- Back-to-Top Button -->
-  <button id="back-to-top"
+  <button id="back-to-top" aria-label="Back to top"
     class="hidden fixed bottom-6 right-6 bg-blue-600 text-white p-3 rounded-full shadow-lg hover:bg-blue-700 transition-all duration-300 z-50">
     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"
       class="w-6 h-6">
@@ -748,10 +753,10 @@
   </button>
 
   <!-- Image Modal -->
-  <div id="image-modal"
+  <div id="image-modal" role="dialog" aria-modal="true" aria-label="Enlarged project image" hidden
     class="hidden fixed top-0 left-0 z-50 w-full h-full bg-black/80 flex items-center justify-center">
-    <span id="close-modal" class="absolute top-6 right-8 text-white text-5xl font-bold cursor-pointer">&times;</span>
-    <img id="modal-image" class="max-w-[90%] max-h-[90%]">
+    <button type="button" id="close-modal" class="absolute top-6 right-8 text-white text-5xl font-bold cursor-pointer">Close image</button>
+    <img id="modal-image" alt="" class="max-w-[90%] max-h-[90%]">
   </div>
 
   <script>
@@ -804,6 +809,7 @@
       }
     });
   </script>
+<script src="./accessibility.js"></script>
 </body>
 
 </html>
