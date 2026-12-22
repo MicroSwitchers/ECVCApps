@@ -1,8 +1,10 @@
-const CACHE_NAME = 'storytap-v1.0.0';
+const CACHE_NAME = 'workshop-v2.0.0';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
   './manifest.json',
+  './accessibility.css',
+  './accessibility.js',
   './icon.svg',
   './quickstories.js'
 ];

@@ -142,10 +142,10 @@
         <img src="appsicon.png" alt="" width="40" height="40">
         <span>Workshop</span>
       </a>
-      <nav class="site-nav" aria-label="Workshop pages">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="switches.html">Switch and Tap</a>
-        <a href="parentresources.html">Parent Resources</a>
+      <nav class="site-nav" aria-label="Workshop navigation">
+        <a href="#resources">Resources</a>
+        <a href="#single-tap-apps">Switch &amp; tap</a>
+        <a href="#about">About</a>
       </nav>
       <div class="site-actions">
         <button id="installButton" class="site-install hidden" type="button">Install app</button>
@@ -177,10 +177,7 @@
 
   <!-- Main Content -->
   <main id="main-content" tabindex="-1" class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
-
-
-    <!-- Hero Section -->
-    <section
+<section
       class="hero-gradient pt-12 sm:pt-16 pb-16 relative overflow-hidden -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8">
       <!-- Decorative elements -->
       <div class="absolute inset-0 overflow-hidden">
@@ -200,38 +197,19 @@
             class="text-4xl sm:text-5xl lg:text-6xl font-bold text-slate-900 tracking-tight leading-tight text-center sm:text-left">
             MicroSwitchers Workshop
             <span
-              class="block text-3xl sm:text-4xl lg:text-5xl bg-gradient-to-r from-blue-500 via-indigo-500 to-purple-600 bg-clip-text text-transparent mt-2">Experimental
-              Apps and Tools</span>
+              class="block text-3xl sm:text-4xl lg:text-5xl bg-gradient-to-r from-blue-500 via-indigo-500 to-purple-600 bg-clip-text text-transparent mt-2">Apps and Resources</span>
           </h1>
         </div>
         <p class="mt-8 max-w-3xl text-xl text-slate-700 leading-relaxed">
-          By <span class="font-semibold text-slate-800">Niall Brown</span> — A collection of my ongoing projects
-          dedicated to exploring technology related to blind and low-vision early intervention and related fields.
+          By <span class="font-semibold text-slate-800">Niall Brown</span> — A collection of apps, activities and assistive technology projects for blind and low-vision early intervention, families and professionals.
         </p>
-        <div class="mt-10 flex flex-col sm:flex-row flex-wrap justify-start gap-4">
-          <a href="#gaze-tracking"
-            class="btn-primary inline-block text-white font-semibold px-8 py-4 rounded-xl hover:bg-blue-700 transition-all text-center">
-            Explore All Apps
-            <svg class="inline-block ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
-            </svg>
-          </a>
-          <a href="switches.html"
-            class="inline-block bg-rose-600 text-white font-semibold px-8 py-4 rounded-xl hover:bg-rose-700 transition-all text-center shadow-md">
-            'Switch and Tap' Access Workshop
-            <svg class="inline-block ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
-            </svg>
-          </a>
-          <a href="#about"
-            class="inline-block bg-white/80 backdrop-blur-sm text-slate-700 font-semibold px-8 py-4 rounded-xl hover:bg-white transition-all text-center border border-slate-200 hover:border-slate-300">
-            Learn More
-          </a>
+        <div class="mt-8 flex flex-col sm:flex-row flex-wrap justify-start gap-4">
+          <a href="#resources" class="btn-primary inline-block text-white font-semibold px-8 py-4 rounded-xl text-center">Browse resources</a>
         </div>
         <!-- PWA Installation Tip -->
         <div
           class="mt-12 bg-blue-100/70 backdrop-blur-sm border border-blue-200/50 text-blue-900 p-4 rounded-xl shadow-sm max-w-3xl"
-          role="alert">
+          >
           <p class="flex items-center text-sm">
             <span class="font-bold text-lg mr-3">💡</span>
             <span>
@@ -243,233 +221,290 @@
         </div>
       </div>
     </section>
-<nav class="workshop-jumps" aria-labelledby="jump-title"><h2 id="jump-title">On this page</h2><ul><li><a href="#about">The Workshop</a></li><li><a href="#gaze-tracking">Image Assessment, AAC and Gaze Tracking</a></li><li><a href="#braille">Braille Apps</a></li><li><a href="#switch-adaptation">Switch Adaptation</a></li><li><a href="#literacy-tools">Literacy Tools</a></li><li><a href="#assistive-devices">Assistive Devices</a></li><li><a href="#calculator-apps">Calculator Apps</a></li><li><a href="#experimental-projects">Experimental Projects</a></li></ul></nav>
-
-    <!-- About Section -->
-    <section id="about" class="py-16 lg:py-20">
-      <div class="max-w-4xl mx-auto text-center">
-        <h2 class="text-3xl font-bold text-slate-900 mb-4">The Workshop</h2>
-        <div class="w-24 h-1 bg-gradient-to-r from-blue-400 via-indigo-500 to-purple-500 mx-auto rounded-full"></div>
-        <div class="mt-8 text-lg text-slate-700 leading-relaxed text-left space-y-4">
-          <p>Welcome to my digital workshop, a collection of my ongoing projects dedicated to exploring technology in
-            blind and low-vision early intervention. This space serves as a workbench for ideas, featuring a mix of
-            3D-printed tools, vibe-coded web applications, and microcontroller-based devices.</p>
-          <p>Some of these projects are polished and may be ready for everyday use, while others are active experiments
-            and proofs-of-concept. The goal is to innovate and share possibilities, so please feel free to explore,
-            adapt, and build upon these projects.</p>
-          <p>Please see each project's GitHub page for licensing information. Most are released under permissive
-            open-source licenses, such as MIT, to encourage building off these ideas.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section Divider -->
-    <div class="section-divider"></div>
-
-    <!-- Image Assessment, AAC and Gaze Tracking Section -->
-    <section id="gaze-tracking" class="py-12">
+<nav class="resource-index" id="resources" aria-labelledby="jump-title">
+  <h2 id="jump-title">Browse resources</h2>
+  <div class="resource-groups"><div class="resource-group"><h3>Play and learning</h3><ul><li><a href="#single-tap-apps">Touch and tap apps</a></li><li><a href="#single-switch-apps">Single switch apps</a></li><li><a href="#literacy-tools">Literacy tools</a></li><li><a href="#braille">Braille apps</a></li></ul></div><div class="resource-group"><h3>Assessment and access</h3><ul><li><a href="#gaze-tracking">Assessment, AAC and gaze tracking</a></li><li><a href="#assistive-devices">Visual assistive tools</a></li><li><a href="#adapted-single-switches">Adapted switches</a></li><li><a href="#microcontroller-devices">Microcontroller devices</a></li></ul></div><div class="resource-group"><h3>Professional tools</h3><ul><li><a href="#calculator-apps">Calculators</a></li><li><a href="#experimental-projects">Experimental projects</a></li><li><a href="#about">About the Workshop</a></li></ul></div></div>
+</nav>
+<section id="single-tap-apps" class="py-12"><span id="switch-adaptation"></span>
+      
       <div class="text-center mb-12">
-        <h2 class="text-3xl font-bold text-slate-900 mb-4">Image Assessment, AAC and Gaze Tracking</h2>
-        <div class="w-24 h-1 bg-gradient-to-r from-indigo-400 via-indigo-500 to-purple-500 mx-auto rounded-full"></div>
-        <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Tools designed for use with gaze tracking hardware and
-          visual assessment</p>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Touch and tap apps</h2>
+        <div class="w-24 h-1 bg-gradient-to-r from-cyan-400 via-teal-500 to-emerald-500 mx-auto rounded-full"></div>
+        <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Especially designed to detect light touch on a touch screen device, but can also be activated by single switch access</p>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
-        <!-- AAC Visual Sandbox -->
+        <!-- Sensory Tap -->
         <div
-          class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col">
+          class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col w-full">
           <div
-            class="h-64 w-full flex gap-2 p-2 border-b border-slate-200 bg-gradient-to-br from-pink-50 via-rose-50 to-red-50">
+            class="h-72 w-full flex gap-2 p-2 border-b border-slate-200 bg-gradient-to-br from-cyan-50 via-teal-50 to-emerald-50">
+            <img
+              class="h-full w-1/2 object-cover object-right rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
+              src="sensorytap.png" alt="Sensory Tap Screenshot 1"
+              onerror="this.onerror=null;this.src='https://placehold.co/300x400/ccfbf1/14b8a6?text=Sensory+Tap';">
             <img
               class="h-full w-1/2 object-cover rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
-              src="aacsandbox1.png" alt="AAC Visual Sandbox Interface"
-              onerror="this.onerror=null;this.src='https://placehold.co/800x600/fce7f3/db2777?text=AAC+Sandbox+1';">
-            <img
-              class="h-full w-1/2 object-cover object-left rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
-              src="aacsandbox2.png" alt="AAC Visual Sandbox Settings"
-              onerror="this.onerror=null;this.src='https://placehold.co/800x600/fce7f3/db2777?text=AAC+Sandbox+2';">
+              src="sensorytap1.png" alt="Sensory Tap Screenshot 2"
+              onerror="this.onerror=null;this.src='https://placehold.co/300x400/ccfbf1/14b8a6?text=Sensory+Tap';">
           </div>
           <div class="p-6 flex-grow flex flex-col">
             <div class="flex-grow">
               <ul class="flex flex-wrap gap-2 mb-2" aria-label="Tags">
                 <li><span
-                    class="text-xs inline-block bg-pink-600 text-white px-2 py-1 rounded-full font-semibold">AAC</span>
-                </li>
+                    class="text-xs inline-block bg-teal-600 text-white px-2 py-1 rounded-full font-semibold">Touch Target</span></li>
+                <li><span
+                    class="text-xs inline-block bg-cyan-600 text-white px-2 py-1 rounded-full font-semibold">Visual Patterns</span></li>
               </ul>
-              <h3 class="text-xl font-bold text-slate-900 mb-2">AAC Visual Sandbox</h3>
-              <p class="text-slate-700 mb-4 leading-relaxed">An app for rapidly displaying images in simple arrays and
-                trying out
-                different visual adaptations. Designed for rapid setup, this tool allows professionals to quickly pull
-                up
-                a few pictures for assessment purposes on any device.</p>
-
-              <div class="mb-4 bg-slate-50 p-4 rounded-lg border border-slate-100">
-                <p class="text-sm font-semibold text-slate-700 mb-2">Key Features:</p>
-                <ul class="text-sm text-slate-600 columns-1 sm:columns-2 gap-4 space-y-1 list-disc list-inside">
-                  <li>Voice output (TTS)</li>
-                  <li>Magnification tools</li>
-                  <li>Colour customization</li>
-                  <li>Quick text-based symbols</li>
-                  <li>Find-It games</li>
-                  <li>Other Visual Adaptations</li>
-                </ul>
-                <p class="mt-4 mb-2"><a href="https://github.com/MicroSwitchers/ACCVisualSandbox" target="_blank"
-                    rel="noopener noreferrer"
-                    class="text-indigo-600 hover:text-indigo-800 hover:underline font-semibold flex items-center gap-1" aria-label="View source code for ACCVisualSandbox on GitHub"><svg
-                      class="w-4 h-4" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24">
-                      <path fill-rule="evenodd" clip-rule="evenodd"
-                        d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
-                    </svg>Get the HTML5 Code on Git Hub</a></p>
-                <p class="text-xs text-slate-500 mt-3 pt-2 border-t border-slate-200">
-                  <span class="font-semibold text-amber-600">Note:</span> This app is designed for rapid setup and
-                  experimentation. It does not save arrays between sessions.
-                </p>
-              </div>
+              <h3 class="text-xl font-bold text-slate-900 mb-2">Sensory Tap</h3>
+              <p class="text-slate-700 mb-4 leading-relaxed">A large colourful touch point on the screen for children to target, creating colourful patterns as feedback on their actions.</p>
             </div>
-            <a href="https://microswitchers.github.io/ACCVisualSandbox/"
-              class="mt-auto block w-full text-center bg-pink-600 text-white font-semibold px-5 py-3 rounded-xl hover:bg-pink-700 transition-all shadow-sm hover:shadow-md">Use
-              AAC Visual Sandbox</a>
+            <a href="https://microswitchers.github.io/SensoryTap/"
+              class="mt-4 inline-block bg-teal-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-teal-700 transition-colors text-center">Use
+              Sensory Tap</a>
           </div>
         </div>
 
-        <!-- GazeCanvas v1 -->
+        
+
+        <!-- TapDeck -->
         <div
-          class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col">
-          <div
-            class="h-64 w-full flex gap-2 p-2 border-b border-slate-200 bg-gradient-to-br from-indigo-50 via-purple-50 to-indigo-100">
-            <img
-              class="h-full w-2/3 object-cover object-left rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
-              src="gazet1.png" alt="GazeCanvas v1 main screenshot"
-              onerror="this.onerror=null;this.src='https://placehold.co/400x600/e0e7ff/6366f1?text=gazet1.png';">
-            <img
-              class="h-full w-1/3 object-cover object-right rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
-              src="gazet1bar.png" alt="GazeCanvas v1 side panel"
-              onerror="this.onerror=null;this.src='https://placehold.co/200x600/e0e7ff/6366f1?text=gazet1bar.png';">
-          </div>
-          <div class="p-6 flex-grow flex flex-col">
-            <div class="flex-grow">
-              <ul class="flex items-center justify-between mb-2" aria-label="Tags">
-                <li><span
-                    class="text-xs inline-block bg-indigo-600 text-white px-2 py-1 rounded-full font-semibold">Gaze
-                    Tracking</span></li>
-                <li><span
-                    class="text-xs inline-block bg-slate-200 text-slate-700 px-2 py-1 rounded-full font-medium">V1</span>
-                </li>
-              </ul>
-              <h3 class="text-xl font-bold text-slate-900 mb-2">GazeCanvas v1</h3>
-              <p class="text-slate-700 mb-4 leading-relaxed">Version 1 of GazeCanvas is a minimal image canvas designed
-                to be
-                efficiently manage visual targets like images, video and text for use with a gaze tracking device
-                overlay. Simple movement animations can be applied to the targets and triggered from the side bar. This
-                requires a gaze tracking device with its own overlay software.</p>
-            </div>
-            <a href="https://microswitchers.github.io/gazecanvas/"
-              class="mt-auto block w-full text-center bg-indigo-600 text-white font-semibold px-5 py-3 rounded-xl hover:bg-indigo-700 transition-all shadow-sm hover:shadow-md">Use
-              GazeCanvas v1</a>
-          </div>
-        </div>
-        <!-- GazeCanvas v2 -->
-        <div
-          class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col">
-          <div
-            class="h-64 w-full flex gap-2 p-2 border-b border-slate-200 bg-gradient-to-br from-indigo-50 via-purple-50 to-indigo-100">
-            <img
-              class="h-full w-2/3 object-cover object-left rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
-              src="gazet2.png" alt="GazeCanvas v2 main screenshot"
-              onerror="this.onerror=null;this.src='https://placehold.co/400x600/e0e7ff/6366f1?text=gazet2.png';">
-            <img
-              class="h-full w-1/3 object-cover object-left rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
-              src="gazet2bar.png" alt="GazeCanvas v2 side panel"
-              onerror="this.onerror=null;this.src='https://placehold.co/200x600/e0e7ff/6366f1?text=gazet2bar.png';">
-          </div>
-          <div class="p-6 flex-grow flex flex-col">
-            <div class="flex-grow">
-              <ul class="flex items-center justify-between mb-2" aria-label="Tags">
-                <li><span
-                    class="text-xs inline-block bg-indigo-600 text-white px-2 py-1 rounded-full font-semibold">Gaze
-                    Tracking</span></li>
-                <li><span
-                    class="text-xs inline-block bg-slate-200 text-slate-700 px-2 py-1 rounded-full font-medium">V2</span>
-                </li>
-              </ul>
-              <h3 class="text-xl font-bold text-slate-900 mb-2">GazeCanvas v2</h3>
-              <p class="text-slate-700 mb-4 leading-relaxed">Version 2 of GazeCanvas is an image canvas designed to be
-                efficiently
-                manage visual targets like images, video, shapes and text for use with a gaze tracking device overlay.
-                Animation can be applied to the targets and triggered by pressing the numbers on a standard keyboard.
-                This requires a gaze tracking device with its own overlay software.</p>
-              <div class="mb-4 bg-slate-50 p-4 rounded-lg border border-slate-100">
-                <p class="text-sm font-semibold text-slate-700 mb-2">Key Features:</p>
-                <ul class="text-sm text-slate-600 columns-1 sm:columns-2 gap-4 space-y-1 list-disc list-inside">
-                  <li>Media Library</li>
-                  <li>Fast image loading</li>
-                  <li>Auto-Load Folders</li>
-                  <li>Include Movement</li>
-                  <li>Add Text</li>
-                  <li>Quick Background Colours</li>
-                  <li>Foreground and Background Images</li>
-                  <li>Create Complexity Images</li>
-                </ul>
-                <p class="text-xs text-slate-500 mt-3 pt-2 border-t border-slate-200">
-                  <span class="font-semibold text-amber-600">Note:</span> This app is designed for rapid setup and
-                  experimentation. It does not save arrays between sessions.
-                </p>
+          class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col w-full">
+          <!-- Gallery Scroll Container -->
+          <div class="relative h-96 w-full bg-gradient-to-br from-cyan-50 via-teal-50 to-emerald-50 group overflow-hidden border-b border-slate-200">
+            <div id="tapdeck-scroll-container"
+              class="flex h-full w-full overflow-x-auto scroll-smooth snap-x snap-mandatory no-scrollbar bg-transparent">
+              <!-- Slide 1 -->
+              <div class="flex-shrink-0 w-1/2 h-full p-2 snap-start flex items-center justify-center">
+                <img class="h-full w-full object-cover rounded-lg shadow-sm clickable-img border border-slate-300 cursor-pointer"
+                  src="touchdeck.png" alt="TapDeck Screenshot 1"
+                  onerror="this.onerror=null;this.src='https://placehold.co/800x600/ccfbf1/14b8a6?text=TapDeck';">
+              </div>
+              <!-- Slide 2 -->
+              <div class="flex-shrink-0 w-1/2 h-full p-2 snap-start flex items-center justify-center">
+                <img class="h-full w-full object-cover rounded-lg shadow-sm clickable-img border border-slate-300 cursor-pointer"
+                  src="touchdeck1.png" alt="TapDeck Screenshot 2"
+                  onerror="this.onerror=null;this.src='https://placehold.co/800x600/ccfbf1/14b8a6?text=TapDeck';">
+              </div>
+              <!-- Slide 3 -->
+              <div class="flex-shrink-0 w-1/2 h-full p-2 snap-start flex items-center justify-center">
+                <img class="h-full w-full object-cover rounded-lg shadow-sm clickable-img border border-slate-300 cursor-pointer"
+                  src="touchdeck2.png" alt="TapDeck Screenshot 3"
+                  onerror="this.onerror=null;this.src='https://placehold.co/800x600/ccfbf1/14b8a6?text=TapDeck';">
+              </div>
+              <!-- Slide 4 -->
+              <div class="flex-shrink-0 w-1/2 h-full p-2 snap-start flex items-center justify-center">
+                <img class="h-full w-full object-cover rounded-lg shadow-sm clickable-img border border-slate-300 cursor-pointer"
+                  src="touchdeck3.png" alt="TapDeck Screenshot 4"
+                  onerror="this.onerror=null;this.src='https://placehold.co/800x600/ccfbf1/14b8a6?text=TapDeck';">
               </div>
             </div>
-            <a href="https://microswitchers.github.io/gazetrakercanvas2/"
-              class="mt-auto block w-full text-center bg-indigo-600 text-white font-semibold px-5 py-3 rounded-xl hover:bg-indigo-700 transition-all shadow-sm hover:shadow-md">Use
-              GazeCanvas v2</a>
-          </div>
-        </div>
-        <!-- 3D Printed Tobii Cradle -->
-        <div
-          class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col">
-          <div
-            class="h-64 w-full flex gap-2 p-2 border-b border-slate-200 bg-gradient-to-br from-indigo-50 via-purple-50 to-indigo-100">
-            <img
-              class="h-full w-1/2 object-cover object-center rounded-lg clickable-img border border-slate-300 cursor-pointer"
-              src="tcradle1.jpg" alt="3D printed cradle for Tobii Eye Tracker 5, view one"
-              onerror="this.onerror=null;this.src='https://placehold.co/400x600/e0e7ff/6366f1?text=tcradle1.jpg';">
-            <img
-              class="h-full w-1/2 object-cover object-center rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
-              src="tcradle2.jpg" alt="3D printed cradle for Tobii Eye Tracker 5, view two"
-              onerror="this.onerror=null;this.src='https://placehold.co/400x600/e0e7ff/6366f1?text=tcradle2.jpg';">
+
+            <!-- Prev Button -->
+            <button onclick="scrollTapDeck(-1)"
+              class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white text-teal-600 p-2 rounded-full shadow-lg transition-all focus:outline-none focus:ring-2 focus:ring-teal-500 opacity-0 group-hover:opacity-100 z-10"
+              aria-label="TapDeck gallery: scroll left">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
+                stroke="currentColor" class="w-6 h-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+              </svg>
+            </button>
+
+            <!-- Next Button -->
+            <button onclick="scrollTapDeck(1)"
+              class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white text-teal-600 p-2 rounded-full shadow-lg transition-all focus:outline-none focus:ring-2 focus:ring-teal-500 opacity-0 group-hover:opacity-100 z-10"
+              aria-label="TapDeck gallery: scroll right">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
+                stroke="currentColor" class="w-6 h-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+              </svg>
+            </button>
           </div>
           <div class="p-6 flex-grow flex flex-col">
             <div class="flex-grow">
               <ul class="flex flex-wrap gap-2 mb-2" aria-label="Tags">
                 <li><span
-                    class="text-xs inline-block bg-indigo-600 text-white px-2 py-1 rounded-full font-semibold">Gaze
-                    Tracking</span></li>
-                <li><span class="text-xs inline-block bg-orange-500 text-white px-2 py-1 rounded-full font-semibold">3D
-                    Printing</span></li>
+                    class="text-xs inline-block bg-teal-600 text-white px-2 py-1 rounded-full font-semibold">Touch Target</span></li>
                 <li><span
-                    class="text-xs inline-block bg-slate-600 text-white px-2 py-1 rounded-full font-semibold">Hardware
-                  </span></li>
+                    class="text-xs inline-block bg-cyan-600 text-white px-2 py-1 rounded-full font-semibold">Voice Output</span></li>
+                <li><span
+                    class="text-xs inline-block bg-pink-600 text-white px-2 py-1 rounded-full font-semibold">Auditory Cues</span></li>
+                <li><span
+                    class="text-xs inline-block bg-indigo-600 text-white px-2 py-1 rounded-full font-semibold">Haptic Cues</span></li>
               </ul>
-              <h3 class="text-xl font-bold text-slate-900 mb-2">3D Printed Cradle for Tobii Eye Tracker 5</h3>
-              <p class="text-slate-700 mb-4 leading-relaxed">A custom-designed 3D printed cradle to hold a Tobii Eye
-                Tracker 5 at the
-                correct angle and position. It's designed to rest on the base of a laptop, propping the eye tracker up
-                against the bottom of the screen for optimal performance.</p>
+              <h3 class="text-xl font-bold text-slate-900 mb-2">TapDeck</h3>
+              <p class="text-slate-700 mb-4 leading-relaxed">
+                A customisable large button app with up to 4 colourful buttons that can speak phrases or play recorded audio when tapped. Buttons can be repositioned, resized, and colour-coded. Each button supports up to 3 rotating phrases with text-to-speech or your own voice recordings. Includes haptic and auditory feedback options, activation cooldown settings, and full-screen mode. Perfect for simple communication, choice-making, or as a cause and effect activity.
+              </p>
+              <p class="mt-4 mb-6"><a href="https://github.com/MicroSwitchers/touchdeckapp" target="_blank" rel="noopener noreferrer" class="text-indigo-600 hover:text-indigo-800 hover:underline font-semibold flex items-center gap-1" aria-label="View source code for touchdeckapp on GitHub"><svg class="w-4 h-4" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>Get the HTML5 Code on Git Hub</a></p>
             </div>
-            <a href="tcradlestl.stl" download="Tobii_Cradle.stl"
-              class="mt-4 block text-center bg-indigo-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-indigo-700 transition-colors">Download
-              .STL File</a>
+            <a href="https://microswitchers.github.io/touchdeckapp/"
+              class="mt-4 inline-block bg-teal-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-teal-700 transition-colors text-center">Use
+              TapDeck</a>
           </div>
         </div>
       </div>
-    </section>
-
-    <!-- Braille Section -->
-    <section id="braille" class="py-12">
+    <div class="section-return"><a href="#resources">Back to resource categories</a></div></section>
+<section id="single-switch-apps" class="py-12">
+      
       <div class="text-center mb-12">
-        <h2 class="text-3xl font-bold text-slate-900 mb-4">Braille Apps</h2>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Single switch apps</h2>
+        <div class="w-24 h-1 bg-gradient-to-r from-purple-400 via-violet-500 to-purple-600 mx-auto rounded-full"></div>
+        <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Engaging cause-and-effect applications for single
+          switch users</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
+        
+        <!-- Cause and Effect Ball Drop -->
+        <div
+          class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col">
+          <img class="h-56 w-full object-cover clickable-img border border-slate-300 cursor-pointer shadow-sm"
+            src="image6.png" alt="Cause and Effect Ball Drop Screenshot"
+            onerror="this.onerror=null;this.src='https://placehold.co/600x400/f3e8ff/8b5cf6?text=image6.png';">
+          <div class="p-6 flex-grow flex flex-col">
+            <div class="flex-grow">
+              <ul class="flex flex-wrap gap-2 mb-2" aria-label="Tags">
+                <li><span
+                    class="text-xs inline-block bg-purple-600 text-white px-2 py-1 rounded-full font-semibold">Cause
+                    and Effect</span></li>
+              </ul>
+              <h3 class="text-xl font-bold text-slate-900 mb-2">Cause and Effect Ball Drop</h3>
+              <p class="text-slate-700 mb-4 leading-relaxed">An app that provides calming, colorful balls that respond
+                to single switch
+                inputs.</p>
+            </div>
+            <a href="https://microswitchers.github.io/bouncingballs/"
+              class="mt-4 inline-block bg-purple-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-purple-700 transition-colors text-center">Use
+              Cause and Effect Ball Drop</a>
+          </div>
+        </div>
+        
+        <!-- HarmonyHopper -->
+        <div
+          class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col">
+          <div
+            class="h-56 w-full flex gap-2 p-2 border-b border-slate-200 bg-gradient-to-br from-purple-50 via-violet-50 to-purple-100">
+            <img
+              class="h-full w-1/2 object-cover rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
+              src="image10.png" alt="HarmonyHopper Screenshot 1"
+              onerror="this.onerror=null;this.src='https://placehold.co/300x400/f3e8ff/8b5cf6?text=image10.png';">
+            <img
+              class="h-full w-1/2 object-cover rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
+              src="image11.png" alt="HarmonyHopper Screenshot 2"
+              onerror="this.onerror=null;this.src='https://placehold.co/300x400/f3e8ff/8b5cf6?text=image11.png';">
+          </div>
+          <div class="p-6 flex-grow flex flex-col">
+            <div class="flex-grow">
+              <ul class="flex flex-wrap gap-2 mb-2" aria-label="Tags">
+                <li><span
+                    class="text-xs inline-block bg-purple-600 text-white px-2 py-1 rounded-full font-semibold">Music
+                  </span></li>
+              </ul>
+              <h3 class="text-xl font-bold text-slate-900 mb-2">HarmonyHopper</h3>
+              <p class="text-slate-700 mb-4 leading-relaxed">A music scanning toy controlled by an adapted single
+                switch.</p>
+            </div>
+            <a href="https://microswitchers.github.io/HarmonyHopper/"
+              class="mt-4 inline-block bg-purple-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-purple-700 transition-colors text-center">Use
+              HarmonyHopper</a>
+          </div>
+        </div>
+      </div>
+    <div class="section-return"><a href="#resources">Back to resource categories</a></div></section>
+<section id="literacy-tools" class="py-12">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Literacy tools</h2>
+        <div class="w-24 h-1 bg-gradient-to-r from-emerald-400 via-teal-500 to-cyan-500 mx-auto rounded-full"></div>
+        <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Tools to support literacy development and reading comprehension</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Salient Feature Highlighting -->
+        <div
+          class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col w-full">
+          <div
+            class="h-96 w-full flex gap-2 p-2 border-b border-slate-200 bg-gradient-to-br from-emerald-50 via-teal-50 to-cyan-50">
+            <img
+              class="h-full w-1/2 object-cover rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
+              src="sfh.png" alt="Salient Feature Highlighting Screenshot 1"
+              onerror="this.onerror=null;this.src='https://placehold.co/300x400/d1fae5/10b981?text=SFH';">
+            <img
+              class="h-full w-1/2 object-cover rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
+              src="sfh1.png" alt="Salient Feature Highlighting Screenshot 2"
+              onerror="this.onerror=null;this.src='https://placehold.co/300x400/d1fae5/10b981?text=SFH';">
+          </div>
+          <div class="p-6 flex-grow flex flex-col">
+            <div class="flex-grow">
+              <ul class="flex flex-wrap gap-2 mb-2" aria-label="Tags">
+                <li><span class="text-xs inline-block bg-emerald-600 text-white px-2 py-1 rounded-full font-semibold">
+                    Literacy</span></li>
+                <li><span class="text-xs inline-block bg-teal-600 text-white px-2 py-1 rounded-full font-semibold">
+                    Visual Learning</span></li>
+                <li><span class="text-xs inline-block bg-cyan-600 text-white px-2 py-1 rounded-full font-semibold">
+                    Comparative Language</span></li>
+              </ul>
+              <h3 class="text-xl font-bold text-slate-900 mb-2">Salient Feature Highlighting (SFH)</h3>
+              <p class="text-slate-700 mb-4 leading-relaxed">A tool for building concepts about pictures by comparing images. The app features two panels that support parents in having conversations that compare pictures, helping to highlight key features (salient features) and discuss similarities and differences between images.</p>
+            </div>
+            <a href="https://microswitchers.github.io/sfh/"
+              class="mt-4 inline-block bg-emerald-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-emerald-700 transition-colors text-center">Use
+              Salient Feature Highlighting</a>
+          </div>
+        </div>
+
+        <!-- Story Tap -->
+        <div
+          class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col w-full">
+          <div
+            class="h-72 w-full flex gap-2 p-2 border-b border-slate-200 bg-gradient-to-br from-cyan-50 via-teal-50 to-emerald-50">
+            <img
+              class="h-full w-1/2 object-cover rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
+              src="storytap1.png" alt="Story Tap Screenshot 1"
+              onerror="this.onerror=null;this.src='https://placehold.co/300x400/ccfbf1/14b8a6?text=Story+Tap';">
+            <img
+              class="h-full w-1/2 object-cover rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
+              src="storytap.png" alt="Story Tap Screenshot 2"
+              onerror="this.onerror=null;this.src='https://placehold.co/300x400/ccfbf1/14b8a6?text=Story+Tap';">
+          </div>
+          <div class="p-6 flex-grow flex flex-col">
+            <div class="flex-grow">
+              <ul class="flex flex-wrap gap-2 mb-2" aria-label="Tags">
+                <li><span
+                    class="text-xs inline-block bg-red-500 text-white px-2 py-1 rounded-full font-semibold">⚠️ Experimental</span></li>
+                <li><span
+                    class="text-xs inline-block bg-emerald-600 text-white px-2 py-1 rounded-full font-semibold">Literacy</span></li>
+                <li><span
+                    class="text-xs inline-block bg-teal-600 text-white px-2 py-1 rounded-full font-semibold">Touch Target</span></li>
+                <li><span
+                    class="text-xs inline-block bg-cyan-600 text-white px-2 py-1 rounded-full font-semibold">Audio Stories</span></li>
+                <li><span
+                    class="text-xs inline-block bg-purple-600 text-white px-2 py-1 rounded-full font-semibold">Local AI</span></li>
+                <li><span
+                    class="text-xs inline-block bg-pink-600 text-white px-2 py-1 rounded-full font-semibold">Auditory Cues</span></li>
+                <li><span
+                    class="text-xs inline-block bg-indigo-600 text-white px-2 py-1 rounded-full font-semibold">Haptic Cues</span></li>
+              </ul>
+              <h3 class="text-xl font-bold text-slate-900 mb-2">Story Tap</h3>
+              <p class="text-slate-700 mb-4 leading-relaxed">
+                An auditory learning tool for listening to stories. Parents can process their own personalised 5-10 sentence stories into an audio book or voice output tool for their child. The app is designed for auditory learning—children can tap through story pages independently like a cause and effect toy, listening as it reads the book in high-quality audio. The app processes everything on your phone or tablet, never sending anything off your device, and it's free—this has only become possible in recent months. The caveat is it may take up to 15-45 minutes on some phones to initially process the story. When that is done, it can be played over and over. The app has a host of visual access options, as well as auditory and haptic cues.
+              </p>
+              <p class="text-slate-600 text-sm mb-4">
+                Runs on the free, open source community project <a href="https://github.com/hexgrad/kokoro" target="_blank" class="text-teal-600 hover:text-teal-700 underline">Kokoro TTS</a>.
+              </p>
+            </div>
+            <a href="https://microswitchers.github.io/storytap/"
+              class="mt-4 inline-block bg-teal-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-teal-700 transition-colors text-center">Use
+              Story Tap</a>
+          </div>
+        </div>
+      </div>
+    <div class="section-return"><a href="#resources">Back to resource categories</a></div></section>
+<section id="braille" class="py-12">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Braille apps</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-teal-400 via-emerald-500 to-green-500 mx-auto rounded-full"></div>
         <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Interactive tools for visual Braille learning and
           practice</p>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
         <!-- Mechanical Braille Writer Simulator -->
         <div
           class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col">
@@ -575,210 +610,173 @@
               the SixKey - Braille Practice Pad</a>
           </div>
         </div>
-        <!-- BrailleFlex -->
-        <div
-          class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col">
-          <img class="h-64 w-full object-cover clickable-img border border-slate-300 cursor-pointer shadow-sm"
-            src="brailleflex.jpg" alt="BrailleFlex Screenshot"
-            onerror="this.onerror=null;this.src='https://placehold.co/600x400/a7f3d0/0f766e?text=brailleflex.jpg';">
-          <div class="p-6 flex-grow flex flex-col">
-            <div class="flex-grow">
-              <ul class="flex flex-wrap gap-2 mb-2" aria-label="Tags">
-                <li><span
-                    class="text-xs inline-block bg-teal-600 text-white px-2 py-1 rounded-full font-semibold">Braille
-                  </span></li>
-                <li><span
-                    class="text-xs inline-block bg-slate-600 text-white px-2 py-1 rounded-full font-medium">Tablet</span>
-                </li>
-                <li><span
-                    class="text-xs inline-block bg-slate-600 text-white px-2 py-1 rounded-full font-medium">Keyboard</span>
-                </li>
-              </ul>
-              <h3 class="text-xl font-bold text-slate-900 mb-2">BrailleFlex</h3>
-              <div class="relative">
-                <div id="desc-brailleflex"
-                  class="description-drawer max-h-24 overflow-hidden transition-all duration-500 ease-in-out relative">
-                  <p class="text-slate-700 leading-relaxed">Practice Braille with flexible key placement. This app works
-                    with a
-                    keyboard's `sdf` and `jkl` keys, or with adjustable on-screen touch keys that can be shifted for a
-                    more comfortable position on a tablet. It's a quick and basic tool for practicing 6 key input
-                    visually and not a full featured Braille app. For best results using the touch keys install the app
-                    through your browser and use landscape mode in full screen.</p>
-                </div>
-                <div
-                  class="fade-overlay absolute bottom-0 left-0 w-full h-12 bg-gradient-to-t from-white to-transparent pointer-events-none transition-opacity duration-300">
-                </div>
-              </div>
-              <button
-                class="read-more-btn text-blue-600 font-bold text-sm mt-2 hover:underline focus:outline-none focus:ring-2 focus:ring-blue-500 rounded"
-                aria-expanded="false" aria-controls="desc-brailleflex">Read More</button>
-            </div>
-            <a href="https://microswitchers.github.io/BrailleFlex/"
-              class="mt-auto block w-full text-center bg-teal-600 text-white font-semibold px-5 py-3 rounded-xl hover:bg-teal-700 transition-all shadow-sm hover:shadow-md">Use
-              BrailleFlex</a>
-          </div>
-        </div>
+        
       </div>
 
       <!-- Section Divider -->
-      <div class="section-divider"></div>
-    </section>
-
-    <!-- Switch Adaptation Section - Link to Subpage -->
-    <section id="switch-adaptation" class="py-12">
+      
+    <div class="section-return"><a href="#resources">Back to resource categories</a></div></section>
+<section id="gaze-tracking" class="py-12"><span id="gaze-canvas"></span>
       <div class="text-center mb-12">
-        <h2 class="text-3xl font-bold text-slate-900 mb-4">Switch Adaptation</h2>
-        <div class="w-24 h-1 bg-gradient-to-r from-rose-400 via-pink-500 to-fuchsia-500 mx-auto rounded-full"></div>
-        <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Hardware, software, and microcontroller tools for
-          single switch access</p>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Assessment, AAC and gaze tracking</h2>
+        <div class="w-24 h-1 bg-gradient-to-r from-indigo-400 via-indigo-500 to-purple-500 mx-auto rounded-full"></div>
+        <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Tools designed for use with gaze tracking hardware and
+          visual assessment</p>
       </div>
-      <div class="w-full">
-        <a href="switches.html"
-          class="block bg-gradient-to-br from-rose-500 via-pink-600 to-fuchsia-600 rounded-2xl shadow-xl hover:shadow-2xl transform transition-all duration-300 hover:-translate-y-2 overflow-hidden group border border-rose-400 relative">
-
-          <!-- Decorative Background Elements -->
-          <div class="absolute inset-0 opacity-20 pointer-events-none">
-            <svg class="absolute -right-20 -top-20 w-64 h-64 text-white" fill="currentColor" viewBox="0 0 100 100">
-              <circle cx="50" cy="50" r="50"></circle>
-            </svg>
-            <svg class="absolute -left-10 -bottom-10 w-32 h-32 text-white" fill="currentColor" viewBox="0 0 100 100">
-              <circle cx="50" cy="50" r="50"></circle>
-            </svg>
-          </div>
-
-          <div class="flex flex-col relative z-10">
-            <!-- Image Gallery Area (Top) -->
-            <div
-              class="w-full pt-10 pb-6 px-6 md:pt-16 md:pb-12 md:px-12 bg-white/5 backdrop-blur-sm border-b border-white/10">
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 md:gap-8 items-center">
-
-                <!-- Image 1: Microcontroller (Left) -->
-                <div
-                  class="aspect-square w-full rounded-2xl bg-white p-2 md:p-3 shadow-lg transform transition-transform duration-500 group-hover:-translate-y-2 group-hover:-rotate-2">
-                  <img src="microcontroller.png" alt="Microcontroller Project"
-                    class="w-full h-full object-cover rounded-xl border border-slate-100"
-                    onerror="this.onerror=null;this.src='https://placehold.co/400/ffe4e6/f43f5e?text=Hardware';">
-                </div>
-
-                <!-- Image 2: Main Switch Image (Center - slightly larger) -->
-                <div
-                  class="aspect-square w-full rounded-2xl bg-white p-2 md:p-3 shadow-2xl transform transition-transform duration-500 scale-105 sm:scale-110 z-10 group-hover:scale-110 sm:group-hover:scale-125 group-hover:-translate-y-2">
-                  <img src="asswitch1.jpg" alt="Alligator Switch"
-                    class="w-full h-full object-cover rounded-xl border border-slate-100"
-                    onerror="this.onerror=null;this.src='https://placehold.co/400/ffe4e6/f43f5e?text=Switch';">
-                </div>
-
-                <!-- Image 3: Sensory Tap App (Right) -->
-                <div
-                  class="aspect-square w-full rounded-2xl bg-white p-2 md:p-3 shadow-lg transform transition-transform duration-500 group-hover:-translate-y-2 group-hover:rotate-2">
-                  <img src="touchdeck.png" alt="TapDeck App"
-                    class="w-full h-full object-cover rounded-xl border border-slate-100"
-                    onerror="this.onerror=null;this.src='https://placehold.co/400/f3e8ff/8b5cf6?text=Apps';">
-                </div>
-
-              </div>
-            </div>
-
-            <!-- Content Area (Bottom) -->
-            <div
-              class="w-full p-8 md:p-12 text-white flex flex-col md:flex-row items-center md:items-start justify-between gap-8 md:gap-12">
-              <!-- Text side -->
-              <div class="flex-1 text-center md:text-left">
-                <div class="flex items-center justify-center md:justify-start gap-3 mb-4">
-                  <ul class="flex flex-wrap gap-2" aria-label="Tags">
-                    <li><span
-                        class="text-[10px] inline-block bg-white/10 border border-white/20 px-2 py-0.5 rounded-full font-semibold uppercase tracking-wider">Hardware</span>
-                    </li>
-                    <li><span
-                        class="text-[10px] inline-block bg-white/10 border border-white/20 px-2 py-0.5 rounded-full font-semibold uppercase tracking-wider">Software</span>
-                    </li>
-                  </ul>
-                </div>
-                <h3
-                  class="text-2xl md:text-3xl font-bold mb-4 drop-shadow-sm group-hover:text-rose-100 transition-colors">
-                  The MicroSwitchers Workshop 'Switch and Tap' Interaction Hub</h3>
-                <p class="text-rose-100 text-base md:text-lg leading-relaxed">
-                  Explore a collection of 3D-printable switches, single-switch apps, accessible tap apps, and
-                  microcontroller access devices designed for single switch access.
-                </p>
-              </div>
-
-              <!-- Button side -->
-              <div class="flex flex-col items-center md:items-end shrink-0 pt-2 lg:pt-6">
-                <div
-                  class="inline-flex items-center justify-center gap-2 bg-white text-rose-600 font-bold px-8 py-4 rounded-xl shadow-lg group-hover:bg-rose-50 transition-all hover:shadow-xl transform group-hover:-translate-y-1 border border-rose-100">
-                  <span>Enter Switch Hub</span>
-                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
-                    stroke="currentColor" class="w-6 h-6 group-hover:translate-x-1 transition-transform">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-                  </svg>
-                </div>
-              </div>
-            </div>
-          </div>
-        </a>
-      </div>
-    </section>
-
-    <!-- Literacy Tools Section -->
-    <section id="literacy-tools" class="py-12">
-      <div class="section-divider"></div>
-      <div class="text-center mb-12">
-        <h2 class="text-3xl font-bold text-slate-900 mb-4">Literacy Tools</h2>
-        <div class="w-24 h-1 bg-gradient-to-r from-emerald-400 via-teal-500 to-cyan-500 mx-auto rounded-full"></div>
-        <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Tools to support literacy development and reading
-          comprehension</p>
-      </div>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <!-- Salient Feature Highlighting -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
+        <!-- AAC Visual Sandbox -->
         <div
-          class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col md:col-span-2">
+          class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col">
           <div
-            class="h-64 w-full flex gap-2 p-2 border-b border-slate-200 bg-gradient-to-br from-emerald-50 via-teal-50 to-cyan-50">
+            class="h-64 w-full flex gap-2 p-2 border-b border-slate-200 bg-gradient-to-br from-pink-50 via-rose-50 to-red-50">
             <img
               class="h-full w-1/2 object-cover rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
-              src="sfh.png" alt="Salient Feature Highlighting Screenshot 1"
-              onerror="this.onerror=null;this.src='https://placehold.co/300x400/d1fae5/10b981?text=SFH';">
+              src="aacsandbox1.png" alt="AAC Visual Sandbox Interface"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x600/fce7f3/db2777?text=AAC+Sandbox+1';">
             <img
-              class="h-full w-1/2 object-cover rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
-              src="sfh1.png" alt="Salient Feature Highlighting Screenshot 2"
-              onerror="this.onerror=null;this.src='https://placehold.co/300x400/d1fae5/10b981?text=SFH';">
+              class="h-full w-1/2 object-cover object-left rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
+              src="aacsandbox2.png" alt="AAC Visual Sandbox Settings"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x600/fce7f3/db2777?text=AAC+Sandbox+2';">
           </div>
           <div class="p-6 flex-grow flex flex-col">
             <div class="flex-grow">
               <ul class="flex flex-wrap gap-2 mb-2" aria-label="Tags">
-                <li><span class="text-xs inline-block bg-emerald-600 text-white px-2 py-1 rounded-full font-semibold">
-                    Literacy</span></li>
-                <li><span class="text-xs inline-block bg-teal-600 text-white px-2 py-1 rounded-full font-semibold">
-                    Visual Learning</span></li>
-                <li><span class="text-xs inline-block bg-cyan-600 text-white px-2 py-1 rounded-full font-semibold">
-                    Comparative Language</span></li>
+                <li><span
+                    class="text-xs inline-block bg-pink-600 text-white px-2 py-1 rounded-full font-semibold">AAC</span>
+                </li>
               </ul>
-              <h3 class="text-xl font-bold text-slate-900 mb-2">Salient Feature Highlighting (SFH)</h3>
-              <p class="text-slate-700 mb-4 leading-relaxed">A tool for building concepts about pictures by comparing
-                images. The app features two panels that support parents in having conversations that compare pictures,
-                helping to highlight key features (salient features) and discuss similarities and differences between
-                images.</p>
-              <p class="mt-4 mb-6"><a href="https://github.com/MicroSwitchers/sfh" target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-indigo-600 hover:text-indigo-800 hover:underline font-semibold flex items-center gap-1" aria-label="View source code for sfh on GitHub"><svg
-                    class="w-4 h-4" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24">
-                    <path fill-rule="evenodd" clip-rule="evenodd"
-                      d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
-                  </svg>Get the HTML5 Code on Git Hub</a></p>
+              <h3 class="text-xl font-bold text-slate-900 mb-2">AAC Visual Sandbox</h3>
+              <p class="text-slate-700 mb-4 leading-relaxed">An app for rapidly displaying images in simple arrays and
+                trying out
+                different visual adaptations. Designed for rapid setup, this tool allows professionals to quickly pull
+                up
+                a few pictures for assessment purposes on any device.</p>
+
+              <div class="mb-4 bg-slate-50 p-4 rounded-lg border border-slate-100">
+                <p class="text-sm font-semibold text-slate-700 mb-2">Key Features:</p>
+                <ul class="text-sm text-slate-600 columns-1 sm:columns-2 gap-4 space-y-1 list-disc list-inside">
+                  <li>Voice output (TTS)</li>
+                  <li>Magnification tools</li>
+                  <li>Colour customization</li>
+                  <li>Quick text-based symbols</li>
+                  <li>Find-It games</li>
+                  <li>Other Visual Adaptations</li>
+                </ul>
+                <p class="mt-4 mb-2"><a href="https://github.com/MicroSwitchers/ACCVisualSandbox" target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-indigo-600 hover:text-indigo-800 hover:underline font-semibold flex items-center gap-1" aria-label="View source code for ACCVisualSandbox on GitHub"><svg
+                      class="w-4 h-4" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                    </svg>Get the HTML5 Code on Git Hub</a></p>
+                <p class="text-xs text-slate-500 mt-3 pt-2 border-t border-slate-200">
+                  <span class="font-semibold text-amber-600">Note:</span> This app is designed for rapid setup and
+                  experimentation. It does not save arrays between sessions.
+                </p>
+              </div>
             </div>
-            <a href="https://microswitchers.github.io/sfh/"
-              class="mt-auto block w-full text-center bg-emerald-600 text-white font-semibold px-5 py-3 rounded-xl hover:bg-emerald-700 transition-all shadow-sm hover:shadow-md">Use
-              Salient Feature Highlighting</a>
+            <a href="https://microswitchers.github.io/ACCVisualSandbox/"
+              class="mt-auto block w-full text-center bg-pink-600 text-white font-semibold px-5 py-3 rounded-xl hover:bg-pink-700 transition-all shadow-sm hover:shadow-md">Use
+              AAC Visual Sandbox</a>
+          </div>
+        </div>
+
+        
+        <!-- GazeCanvas v2 -->
+        <div
+          class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col">
+          <div
+            class="h-64 w-full flex gap-2 p-2 border-b border-slate-200 bg-gradient-to-br from-indigo-50 via-purple-50 to-indigo-100">
+            <img
+              class="h-full w-2/3 object-cover object-left rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
+              src="gazet2.png" alt="GazeCanvas v2 main screenshot"
+              onerror="this.onerror=null;this.src='https://placehold.co/400x600/e0e7ff/6366f1?text=gazet2.png';">
+            <img
+              class="h-full w-1/3 object-cover object-left rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
+              src="gazet2bar.png" alt="GazeCanvas v2 side panel"
+              onerror="this.onerror=null;this.src='https://placehold.co/200x600/e0e7ff/6366f1?text=gazet2bar.png';">
+          </div>
+          <div class="p-6 flex-grow flex flex-col">
+            <div class="flex-grow">
+              <ul class="flex items-center justify-between mb-2" aria-label="Tags">
+                <li><span
+                    class="text-xs inline-block bg-indigo-600 text-white px-2 py-1 rounded-full font-semibold">Gaze
+                    Tracking</span></li>
+                <li><span
+                    class="text-xs inline-block bg-slate-200 text-slate-700 px-2 py-1 rounded-full font-medium">V2</span>
+                </li>
+              </ul>
+              <h3 class="text-xl font-bold text-slate-900 mb-2">GazeCanvas v2</h3>
+              <p class="text-slate-700 mb-4 leading-relaxed">Version 2 of GazeCanvas is an image canvas designed to be
+                efficiently
+                manage visual targets like images, video, shapes and text for use with a gaze tracking device overlay.
+                Animation can be applied to the targets and triggered by pressing the numbers on a standard keyboard.
+                This requires a gaze tracking device with its own overlay software.</p>
+              <div class="mb-4 bg-slate-50 p-4 rounded-lg border border-slate-100">
+                <p class="text-sm font-semibold text-slate-700 mb-2">Key Features:</p>
+                <ul class="text-sm text-slate-600 columns-1 sm:columns-2 gap-4 space-y-1 list-disc list-inside">
+                  <li>Media Library</li>
+                  <li>Fast image loading</li>
+                  <li>Auto-Load Folders</li>
+                  <li>Include Movement</li>
+                  <li>Add Text</li>
+                  <li>Quick Background Colours</li>
+                  <li>Foreground and Background Images</li>
+                  <li>Create Complexity Images</li>
+                </ul>
+                <p class="text-xs text-slate-500 mt-3 pt-2 border-t border-slate-200">
+                  <span class="font-semibold text-amber-600">Note:</span> This app is designed for rapid setup and
+                  experimentation. It does not save arrays between sessions.
+                </p>
+              </div>
+            </div>
+            <a href="https://microswitchers.github.io/gazetrakercanvas2/"
+              class="mt-auto block w-full text-center bg-indigo-600 text-white font-semibold px-5 py-3 rounded-xl hover:bg-indigo-700 transition-all shadow-sm hover:shadow-md">Use
+              GazeCanvas v2</a>
+          </div>
+        </div>
+        <!-- 3D Printed Tobii Cradle -->
+        <div
+          class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col">
+          <div
+            class="h-64 w-full flex gap-2 p-2 border-b border-slate-200 bg-gradient-to-br from-indigo-50 via-purple-50 to-indigo-100">
+            <img
+              class="h-full w-1/2 object-cover object-center rounded-lg clickable-img border border-slate-300 cursor-pointer"
+              src="tcradle1.jpg" alt="3D printed cradle for Tobii Eye Tracker 5, view one"
+              onerror="this.onerror=null;this.src='https://placehold.co/400x600/e0e7ff/6366f1?text=tcradle1.jpg';">
+            <img
+              class="h-full w-1/2 object-cover object-center rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
+              src="tcradle2.jpg" alt="3D printed cradle for Tobii Eye Tracker 5, view two"
+              onerror="this.onerror=null;this.src='https://placehold.co/400x600/e0e7ff/6366f1?text=tcradle2.jpg';">
+          </div>
+          <div class="p-6 flex-grow flex flex-col">
+            <div class="flex-grow">
+              <ul class="flex flex-wrap gap-2 mb-2" aria-label="Tags">
+                <li><span
+                    class="text-xs inline-block bg-indigo-600 text-white px-2 py-1 rounded-full font-semibold">Gaze
+                    Tracking</span></li>
+                <li><span class="text-xs inline-block bg-orange-500 text-white px-2 py-1 rounded-full font-semibold">3D
+                    Printing</span></li>
+                <li><span
+                    class="text-xs inline-block bg-slate-600 text-white px-2 py-1 rounded-full font-semibold">Hardware
+                  </span></li>
+              </ul>
+              <h3 class="text-xl font-bold text-slate-900 mb-2">3D Printed Cradle for Tobii Eye Tracker 5</h3>
+              <p class="text-slate-700 mb-4 leading-relaxed">A custom-designed 3D printed cradle to hold a Tobii Eye
+                Tracker 5 at the
+                correct angle and position. It's designed to rest on the base of a laptop, propping the eye tracker up
+                against the bottom of the screen for optimal performance.</p>
+            </div>
+            <a href="tcradlestl.stl" download="Tobii_Cradle.stl"
+              class="mt-4 block text-center bg-indigo-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-indigo-700 transition-colors">Download
+              .STL File</a>
           </div>
         </div>
       </div>
-    </section>
-
-    <!-- Assistive Devices Section -->
-    <section id="assistive-devices" class="py-12">
+    <div class="section-return"><a href="#resources">Back to resource categories</a></div></section>
+<section id="assistive-devices" class="py-12"><span id="light-box"></span>
       <div class="text-center mb-12">
-        <h2 class="text-3xl font-bold text-slate-900 mb-4">Assistive Devices</h2>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Visual assistive tools</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-emerald-400 via-green-500 to-lime-500 mx-auto rounded-full"></div>
         <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">simple assistive device apps that turn your phone or
           tablet into an assistive device</p>
@@ -824,18 +822,229 @@
       </div>
 
       <!-- Section Divider -->
-      <div class="section-divider"></div>
-    </section>
-
-    <!-- Calculator Apps Section -->
-    <section id="calculator-apps" class="py-12">
+      
+    <div class="section-return"><a href="#resources">Back to resource categories</a></div></section>
+<section id="adapted-single-switches" class="py-12">
       <div class="text-center mb-12">
-        <h2 class="text-3xl font-bold text-slate-900 mb-4">Calculator Apps</h2>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Adapted switches</h2>
+        <div class="w-24 h-1 bg-gradient-to-r from-rose-400 via-pink-500 to-fuchsia-500 mx-auto rounded-full"></div>
+        <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Hardware and software tools for single switch
+          interaction</p>
+      </div>
+      <div class="flex justify-center">
+        <!-- 3D Printed Single Switch -->
+        <div
+          class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col w-full max-w-5xl">
+          <!-- Gallery Scroll Container -->
+          <div class="relative h-96 w-full bg-slate-100 group overflow-hidden border-b border-slate-200">
+            <div id="alligator-scroll-container"
+              class="flex h-full w-full overflow-x-auto scroll-smooth snap-x snap-mandatory no-scrollbar bg-slate-100">
+              <!-- Slide 1 -->
+              <div
+                class="flex-shrink-0 w-1/2 h-full p-2 snap-start bg-gradient-to-br from-rose-50 via-pink-50 to-rose-100 flex items-center justify-center">
+                <img src="asswitch1.jpg"
+                  class="h-full w-full object-cover rounded-lg shadow-sm clickable-img border border-slate-300 cursor-pointer"
+                  alt="Alligator Switch View 1"
+                  onerror="this.onerror=null;this.src='https://placehold.co/300x500/ffe4e6/f43f5e?text=Switch+1';">
+              </div>
+
+              <!-- Slide 3 -->
+              <div
+                class="flex-shrink-0 w-1/2 h-full p-2 snap-start bg-gradient-to-br from-rose-50 via-pink-50 to-rose-100 flex items-center justify-center">
+                <img src="asswitch3.jpg"
+                  class="h-full w-full object-cover rounded-lg shadow-sm clickable-img border border-slate-300 cursor-pointer"
+                  alt="Alligator Switch View 3"
+                  onerror="this.onerror=null;this.src='https://placehold.co/300x500/ffe4e6/f43f5e?text=Switch+3';">
+              </div>
+              <!-- Slide 4 -->
+              <div
+                class="flex-shrink-0 w-1/2 h-full p-2 snap-start bg-gradient-to-br from-rose-50 via-pink-50 to-rose-100 flex items-center justify-center">
+                <img src="switchconcept.png"
+                  class="h-full w-full object-cover rounded-lg shadow-sm clickable-img border border-slate-300 cursor-pointer"
+                  alt="Alligator Switch Concept"
+                  onerror="this.onerror=null;this.src='https://placehold.co/300x500/ffe4e6/f43f5e?text=Concept';">
+              </div>
+            </div>
+
+            <!-- Prev Button -->
+            <button onclick="scrollAlligator(-1)"
+              class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white text-rose-600 p-2 rounded-full shadow-lg transition-all focus:outline-none focus:ring-2 focus:ring-rose-500 opacity-0 group-hover:opacity-100 z-10"
+              aria-label="Alligator Switch gallery: scroll left">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
+                stroke="currentColor" class="w-6 h-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+              </svg>
+            </button>
+
+            <!-- Next Button -->
+            <button onclick="scrollAlligator(1)"
+              class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white text-rose-600 p-2 rounded-full shadow-lg transition-all focus:outline-none focus:ring-2 focus:ring-rose-500 opacity-0 group-hover:opacity-100 z-10"
+              aria-label="Alligator Switch gallery: scroll right">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
+                stroke="currentColor" class="w-6 h-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="p-6 flex-grow flex flex-col">
+            <div class="flex-grow">
+              <ul class="flex flex-wrap gap-2 mb-2" aria-label="Tags">
+                <li><span
+                    class="text-xs inline-block bg-rose-600 text-white px-2 py-1 rounded-full font-semibold">Hardware
+                  </span></li>
+                <li><span class="text-xs inline-block bg-orange-500 text-white px-2 py-1 rounded-full font-semibold">3D
+                    Printing</span></li>
+              </ul>
+              <h3 class="text-xl font-bold text-slate-900 mb-2">The Alligator Switch</h3>
+              <p class="text-slate-700 mb-4 leading-relaxed">
+                The Alligator Switch is a 3D-printable access tool designed to support individuals with unique movement
+                patterns. Its low-profile, contoured shape allows it to be positioned at various angles under a user's
+                hand to find the most ergonomic fit, while the activation mechanism requires minimal movement.
+              </p>
+              <p class="text-slate-700 mb-4 leading-relaxed">
+                This print-in-place design is printed as a single unit. With the addition of a tactile switch and a
+                cord, the entire assembly consists of only three parts. This project is ideal for makers with moderate
+                3D printing experience and basic soldering skills.
+              </p>
+
+              <details class="group mb-4 marker:content-none">
+                <summary
+                  class="flex items-center font-bold text-slate-800 cursor-pointer hover:text-rose-600 transition-colors list-none">
+                  <span class="mr-2 transition-transform group-open:rotate-90">▶</span>
+                  🛠️ Build Specifications & Materials
+                </summary>
+                <div class="mt-2 pl-4 border-l-2 border-rose-200">
+                  <ul class="list-none space-y-2 text-sm text-slate-700">
+                    <li><strong class="font-semibold text-slate-900">Material:</strong> PETG – Recommended for its
+                      durability. PLA is more prone to cracking under the repeated pressure applied to the hinges.</li>
+                    <li><strong class="font-semibold text-slate-900">Print Orientation:</strong> Upright – Position with
+                      hinges on the base so print lines orbit the hinges rather than passing through them for maximum
+                      strength.</li>
+                    <li><strong class="font-semibold text-slate-900">Tactile Switch:</strong> Omron B3F-4055 (or
+                      similar) – Chosen for its specific push-back force. Note: If using a different switch, you may
+                      need
+                      to adjust the base tolerances.</li>
+                    <li><strong class="font-semibold text-slate-900">Cord:</strong> 3.5mm Male Mono Jack – Or a 3.5mm
+                      mono plug cord/patch cable to allow for adjustable lengths.</li>
+                    <li><strong class="font-semibold text-slate-900">Adhesive:</strong> Hot Glue – Used to secure the
+                      switch and the cable in its channel.</li>
+                  </ul>
+                </div>
+              </details>
+
+              <details class="group mb-4 marker:content-none">
+                <summary
+                  class="flex items-center font-bold text-slate-800 cursor-pointer hover:text-rose-600 transition-colors list-none">
+                  <span class="mr-2 transition-transform group-open:rotate-90">▶</span>
+                  📖 Assembly & Pro-Tips
+                </summary>
+                <div class="mt-2 text-sm text-slate-700 pl-4 border-l-2 border-rose-200 space-y-2">
+                  <p><strong class="font-semibold">Switch Placement:</strong> Use tweezers to carefully pry the switch
+                    open and place it inside. A small bead of hot glue on the bottom of the switch can help raise it by
+                    a millimeter to achieve the perfect activation feel.</p>
+                  <p><strong class="font-semibold">Testing & Adjustment:</strong> Always test the tactile switch
+                    activation before gluing. The design intentionally leaves some space for builders to dial in the
+                    perfect activation feel. If needed (and only if needed), a bead of hot glue or a small shim can
+                    boost
+                    the switch up by a millimeter or two.</p>
+                  <p><strong class="font-semibold">Usage:</strong> When positioned correctly, the user can rest their
+                    hand
+                    gently on the switch, and a small movement will activate it.</p>
+                  <p><strong class="font-semibold">Feedback:</strong> When calibrated correctly, the switch provides a
+                    highly satisfying tactile and auditory "click."</p>
+                </div>
+              </details>
+
+              <div class="bg-amber-50 border-l-4 border-amber-500 p-4 rounded-r-md">
+                <div class="flex">
+                  <div class="flex-shrink-0">
+                    <svg class="h-5 w-5 text-amber-500" viewBox="0 0 20 20" fill="currentColor">
+                      <path fill-rule="evenodd"
+                        d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z"
+                        clip-rule="evenodd" />
+                    </svg>
+                  </div>
+                  <div class="ml-3">
+                    <h3 class="text-sm font-medium text-amber-800">Safety Note</h3>
+                    <div class="mt-2 text-sm text-amber-700">
+                      <p>All single switches pose a potential choking hazard due to the cord or risk of breakage. This
+                        device should be used under supervision with children or any individual at risk of placing small
+                        parts in their mouth.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-4 flex flex-col sm:flex-row gap-3">
+              <a href="Single Flap Alligator Switch V3.stl" download="Single Flap Alligator Switch V3.stl"
+                class="flex-1 text-center bg-rose-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-rose-700 transition-colors">
+                Download .STL
+              </a>
+              <a href="Single Flap Alligator Switch V3.blend" download="Single Flap Alligator Switch V3.blend"
+                class="flex-1 text-center bg-slate-500 text-white font-semibold px-5 py-2 rounded-lg hover:bg-slate-600 transition-colors">
+                Download .BLEND
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    <div class="section-return"><a href="#resources">Back to resource categories</a></div></section>
+<section id="microcontroller-devices" class="py-12">
+      
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Microcontroller devices</h2>
+        <div class="w-24 h-1 bg-gradient-to-r from-orange-400 via-amber-500 to-yellow-500 mx-auto rounded-full"></div>
+        <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Hardware solutions for enhanced switch accessibility and
+          interaction</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div
+          class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col md:col-span-2 max-w-4xl mx-auto w-full">
+          <div
+            class="h-72 w-full flex gap-2 p-2 border-b border-slate-200 bg-gradient-to-br from-slate-50 via-gray-50 to-slate-100">
+            <img class="h-full w-full object-contain rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
+              src="microcontroller.png" alt="Microcontroller Device"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x600/f1f5f9/64748b?text=Microcontroller';">
+          </div>
+          <div class="p-6 flex-grow flex flex-col">
+            <div class="flex-grow">
+              <ul class="flex flex-wrap gap-2 mb-2" aria-label="Tags">
+                <li><span
+                    class="text-xs inline-block bg-orange-600 text-white px-2 py-1 rounded-full font-semibold">Hardware
+                  </span></li>
+                <li><span class="text-xs inline-block bg-indigo-600 text-white px-2 py-1 rounded-full font-medium">
+                    Microcontroller</span></li>
+                <li><span
+                    class="text-xs inline-block bg-red-600 text-white px-2 py-1 rounded-full font-medium">Experimental
+                  </span></li>
+              </ul>
+              <h3 class="text-xl font-bold text-slate-900 mb-2">3-Function Cause & Effect Single Switch Port</h3>
+              <div class="text-slate-700 mb-4 space-y-2 leading-relaxed">
+                <p>A microcontroller-based project that offers three different cause-and-effect functions for single
+                  switch users.</p>
+                <ul class="list-disc list-inside text-sm pl-2">
+                  <li>Regular Left Mouse Click (click-hold-release)</li>
+                  <li>Direct Left Mouse Click (click-auto release)</li>
+                  <li>Timed Left Mouse Click (click-custom timer- auto release)</li>
+                </ul>
+              </div>
+            </div>
+            <a href="https://github.com/MicroSwitchers/3-Function-Cause-and-Effect-Single-Switch-Port"
+              class="mt-4 inline-block bg-orange-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-orange-700 transition-colors text-center">Learn
+              More</a>
+          </div>
+        </div>
+      </div>
+    <div class="section-return"><a href="#resources">Back to resource categories</a></div></section>
+<section id="calculator-apps" class="py-12">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Calculators</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-blue-400 via-blue-500 to-cyan-500 mx-auto rounded-full"></div>
         <p class="mt-4 text-lg text-slate-600 max-w-2xl mx-auto">Simple calculation tools to help with everyday field
           tasks</p>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
         <!-- CVI Range Rating II Calculator -->
         <div
           class="bg-white/80 backdrop-blur-sm rounded-2xl shadow-lg border border-white/50 overflow-hidden card-hover-effect flex flex-col">
@@ -896,42 +1105,15 @@
               the Age by Weeks and Category Calculator</a>
           </div>
         </div>
-        <!-- Excel Formula Generator -->
-        <div
-          class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col">
-          <img
-            class="h-64 w-full object-cover object-top clickable-img border border-slate-300 cursor-pointer shadow-sm"
-            src="excelformulasscreen.png" alt="Excel Formula Generator interface showing formula creation tools"
-            onerror="this.onerror=null;this.src='https://placehold.co/600x400/e2e8f0/64748b?text=excelformulasscreen.png';">
-          <div class="p-6 flex-grow flex flex-col">
-            <div class="flex-grow">
-              <ul class="flex flex-wrap gap-2 mb-2" aria-label="Tags">
-                <li><span class="text-xs inline-block bg-blue-600 text-white px-2 py-1 rounded-full font-semibold">
-                    Calculator</span></li>
-                <li><span
-                    class="text-xs inline-block bg-orange-600 text-white px-2 py-1 rounded-full font-medium">Unstable</span>
-                </li>
-              </ul>
-              <h3 class="text-xl font-bold text-slate-900 mb-2">Excel Formula Generator</h3>
-              <p class="text-slate-700 mb-4 leading-relaxed">ECVCs can use this app to easily create formulas to
-                calculate time elapsed,
-                ages and age categories in Excel.</p>
-            </div>
-            <a href="https://microswitchers.github.io/timecalcformulas/"
-              class="mt-auto block w-full text-center bg-blue-600 text-white font-semibold px-5 py-3 rounded-xl hover:bg-blue-700 transition-all shadow-sm hover:shadow-md">Use
-              the Excel Formula Generator</a>
-          </div>
-        </div>
+        
       </div>
 
       <!-- Section Divider -->
-      <div class="section-divider"></div>
-    </section>
-
-    <!-- Experimental Projects Section -->
-    <section id="experimental-projects" class="py-12">
+      
+    <div class="section-return"><a href="#resources">Back to resource categories</a></div></section>
+<section id="experimental-projects" class="py-12">
       <div class="text-center mb-12">
-        <h2 class="text-3xl font-bold text-slate-900 mb-4">Experimental Projects</h2>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Experimental projects</h2>
         <div class="w-24 h-1 bg-gradient-to-r from-slate-400 via-gray-500 to-zinc-500 mx-auto rounded-full"></div>
         <p class="mt-4 text-lg text-slate-700 max-w-2xl mx-auto">Early prototypes and concepts.</p>
       </div>
@@ -1015,33 +1197,26 @@
               the Activation Tester</a>
           </div>
         </div>
-        <!-- Appointment Reminder App -->
-        <div
-          class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col">
-          <img class="h-64 w-full object-cover clickable-img border border-slate-300 cursor-pointer shadow-sm"
-            src="appointmentreminder.png" alt="Appointment Reminder App Screenshot"
-            onerror="this.onerror=null;this.src='https://placehold.co/600x400/e2e8f0/475569?text=appointmentreminder.png';">
-          <div class="p-6 flex-grow flex flex-col">
-            <div class="flex-grow">
-              <ul class="flex flex-wrap gap-2 mb-2" aria-label="Tags">
-                <li><span class="text-xs inline-block bg-slate-600 text-white px-2 py-1 rounded-full font-semibold">
-                    Utility</span></li>
-              </ul>
-              <h3 class="text-xl font-bold text-slate-900 mb-2">Appointment Reminder App</h3>
-              <p class="text-slate-700 mb-4 leading-relaxed">A visual timer that provides alerts for upcoming
-                appointments. Meant to be left open on a desktop computer to give a persistent visual reminder. It is
-                particularly focused on providing visual and auditory cues for people with difficulty perceiving,
-                feeling, or accurately estimating the passage of time.</p>
-            </div>
-            <a href="https://microswitchers.github.io/AppointmentReminderApp/"
-              class="mt-auto block w-full text-center bg-slate-600 text-white font-semibold px-5 py-3 rounded-xl hover:bg-slate-700 transition-all shadow-sm hover:shadow-md">Use
-              the Appointment Reminder App</a>
-          </div>
+        
+      </div>
+    <div class="section-return"><a href="#resources">Back to resource categories</a></div></section>
+<section id="about" class="py-16 lg:py-20">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">About the Workshop</h2>
+        <div class="w-24 h-1 bg-gradient-to-r from-blue-400 via-indigo-500 to-purple-500 mx-auto rounded-full"></div>
+        <div class="mt-8 text-lg text-slate-700 leading-relaxed text-left space-y-4">
+          <p>Welcome to my digital workshop, a collection of my ongoing projects dedicated to exploring technology in
+            blind and low-vision early intervention. This space serves as a workbench for ideas, featuring a mix of
+            3D-printed tools, vibe-coded web applications, and microcontroller-based devices.</p>
+          <p>Some of these projects are polished and may be ready for everyday use, while others are active experiments
+            and proofs-of-concept. The goal is to innovate and share possibilities, so please feel free to explore,
+            adapt, and build upon these projects.</p>
+          <p>Please see each project's GitHub page for licensing information. Most are released under permissive
+            open-source licenses, such as MIT, to encourage building off these ideas.</p>
         </div>
       </div>
-    </section>
-
-  </main>
+    <div class="section-return"><a href="#resources">Back to resource categories</a></div></section>
+</main>
 
   <!-- Footer -->
   <footer class="bg-slate-800 text-white border-t border-slate-700">
@@ -1205,6 +1380,32 @@
         });
       }
     });
+    // Alligator Switch Gallery Scroll Logic
+    function scrollAlligator(direction) {
+      const container = document.getElementById('alligator-scroll-container');
+      if (container) {
+        // Scroll by half the container width
+        const scrollAmount = container.clientWidth * 0.5;
+        container.scrollBy({
+          left: scrollAmount * direction,
+          behavior: 'smooth'
+        });
+      }
+    }
+
+    // TapDeck Gallery Scroll Logic
+    function scrollTapDeck(direction) {
+      const container = document.getElementById('tapdeck-scroll-container');
+      if (container) {
+        // Scroll by half the container width
+        const scrollAmount = container.clientWidth * 0.5;
+        container.scrollBy({
+          left: scrollAmount * direction,
+          behavior: 'smooth'
+        });
+      }
+    }
+
   </script>
 
   <!-- PWA Service Worker Registration -->

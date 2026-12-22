@@ -111,3 +111,26 @@ html[data-workshop-contrast="high"] .display-toggle, html[data-workshop-contrast
 html[data-workshop-contrast="high"] .display-switch { background:#000; border:2px solid #fff; }
 html[data-workshop-contrast="high"] .display-toggle[aria-pressed="true"] .display-switch { background:#ffea75; border-color:#ffea75; }
 html[data-workshop-contrast="high"] .display-toggle[aria-pressed="true"] .display-switch::after { background:#000; }
+
+/* Single-page resource directory. */
+.resource-index { margin:2rem 0 1.5rem; padding:1.25rem 1.5rem; border:1px solid #cbd5e1; background:#fff; border-radius:1rem; }
+.resource-index h2 { font-size:1.4rem; font-weight:750; margin:0 0 1rem; color:#172033; }
+.resource-groups { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+.resource-group { border-inline-start:3px solid #b9cce6; padding-inline-start:1rem; }
+.resource-group h3 { font-size:1.06rem; font-weight:700; color:#172033; margin:0 0 .3rem; }
+.resource-group ul { list-style:none; margin:0; padding:0; }
+.resource-group a { display:block; min-height:44px; padding:.5rem 0; line-height:1.45; font-weight:600; color:#174ea6; }
+main > section[id] { scroll-margin-top:1rem; border-top:1px solid #dbe3ee; }
+main > section[id] > .text-center { text-align:start; margin-bottom:1.7rem; }
+main > section[id] > .text-center > div { margin-inline-start:0; }
+main > section[id] > .text-center > p { margin-inline-start:0; }
+main > section[id] .card-hover-effect { border:1px solid #dbe3ee; }
+.section-return { margin-top:1.2rem; text-align:end; }
+.section-return a { color:#174ea6; font-weight:600; display:inline-flex; align-items:center; min-height:44px; }
+.no-scrollbar::-webkit-scrollbar { display:none; }
+.no-scrollbar { scrollbar-width:none; }
+button[onclick^="scroll"]:focus-visible { position:absolute; z-index:12; }
+@media(max-width:760px) { .resource-groups {grid-template-columns:minmax(0,1fr);} .resource-index {padding:1rem;} }
+html[data-workshop-size="large"] .resource-groups, html[data-workshop-size="larger"] .resource-groups {grid-template-columns:minmax(0,1fr);}
+html[data-workshop-contrast="high"] .resource-index, html[data-workshop-contrast="high"] .resource-group { color:#fff; background:#000; border-color:#fff; }
+html[data-workshop-contrast="high"] main > section[id] {border-color:#fff;}
