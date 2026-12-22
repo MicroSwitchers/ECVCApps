@@ -59,3 +59,10 @@ html[data-workshop-contrast="high"] .section-divider { background:#fff !importan
 .clickable-img[role="button"] { cursor:zoom-in; }
 @media(max-width:640px){ .workshop-access {margin:1rem .75rem;} .workshop-jumps ul {display:block;} .workshop-jumps a {min-height:44px;} header nav {flex-wrap:wrap;} main h1 {overflow-wrap:anywhere;} }
 @media(prefers-reduced-motion:reduce){ *,*::before,*::after { animation-duration:.001ms !important; transition-duration:.001ms !important; scroll-behavior:auto !important; } }
+
+/* Keep link contrast high even on originally tinted navigation cards. */
+html[data-workshop-contrast="high"] a, html[data-workshop-contrast="high"] a:hover { background-color:#000 !important; color:#ffea75 !important; }
+html[data-workshop-contrast="high"] .workshop-access button[aria-pressed="true"] { background:#ffea75 !important; color:#000 !important; }
+html[data-workshop-size="large"] header nav, html[data-workshop-size="larger"] header nav {flex-wrap:wrap; gap:.25rem;}
+main h1 { overflow-wrap:anywhere; }
+html[data-workshop-size="large"] .hero-gradient .flex.flex-col, html[data-workshop-size="larger"] .hero-gradient .flex.flex-col { flex-direction:column; }
