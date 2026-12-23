@@ -133,15 +133,15 @@
   <link rel="stylesheet" href="./workshop-theme.css?v=visual5">
 <style>
 main#main-content [data-preview="bubble"] > div:first-child {aspect-ratio:2048/1124; background:#18191d;}
-#cradle-gallery { position:relative; touch-action:pan-y pinch-zoom; }
-#cradle-gallery img.clickable-img { width:100%; height:100%; object-position:center; touch-action:pan-y pinch-zoom; }
-#cradle-gallery img[hidden] { display:none; }
-#cradle-gallery button { position:absolute; top:50%; transform:translateY(-50%); display:grid; place-items:center; width:46px; height:46px; border:1px solid #8493ab; border-radius:50%; background:#fff; color:#174a83; box-shadow:0 2px 6px #0004; }
-#cradle-gallery button:first-of-type { left:10px; }
-#cradle-gallery button:last-of-type { right:10px; }
-#cradle-gallery button:hover { background:#dfedff; }
-#cradle-gallery button:focus-visible { outline:3px solid #ffde32 !important; box-shadow:0 0 0 7px #101828 !important; }
-#cradle-gallery [role=status] { position:absolute; bottom:.6rem; left:50%; transform:translateX(-50%); background:#111827; color:white; border:1px solid white; border-radius:2rem; padding:.2rem .85rem; font-weight:600; font-size:.95rem; pointer-events:none; }
+:is(#cradle-gallery,#sensory-gallery) { position:relative; touch-action:pan-y pinch-zoom; }
+:is(#cradle-gallery,#sensory-gallery) img.clickable-img { width:100%; height:100%; object-position:center; touch-action:pan-y pinch-zoom; }
+:is(#cradle-gallery,#sensory-gallery) img[hidden] { display:none; }
+:is(#cradle-gallery,#sensory-gallery) button { position:absolute; top:50%; transform:translateY(-50%); display:grid; place-items:center; width:46px; height:46px; border:1px solid #8493ab; border-radius:50%; background:#fff; color:#174a83; box-shadow:0 2px 6px #0004; }
+:is(#cradle-gallery,#sensory-gallery) button:first-of-type { left:10px; }
+:is(#cradle-gallery,#sensory-gallery) button:last-of-type { right:10px; }
+:is(#cradle-gallery,#sensory-gallery) button:hover { background:#dfedff; }
+:is(#cradle-gallery,#sensory-gallery) button:focus-visible { outline:3px solid #ffde32 !important; box-shadow:0 0 0 7px #101828 !important; }
+:is(#cradle-gallery,#sensory-gallery) [role=status] { position:absolute; bottom:.6rem; left:50%; transform:translateX(-50%); background:#111827; color:white; border:1px solid white; border-radius:2rem; padding:.2rem .85rem; font-weight:600; font-size:.95rem; pointer-events:none; }
 </style>
 <style>
 /* Workshop reading options */
@@ -227,6 +227,22 @@ html:not([data-workshop-contrast="high"]) main [data-preview] a[aria-label^="Vie
 html:not([data-workshop-contrast="high"]) main [data-preview] :is(.bg-slate-50,.bg-blue-50) { border-color:#a4b5ca; }
 html:not([data-workshop-contrast="high"]) footer .text-slate-400 { color:#e0e8f2; }
 html:not([data-workshop-contrast="high"]) footer a.text-blue-400 { color:#a9d5ff; }
+</style>
+<style>
+main #sensory-gallery {
+  display:grid; grid-template-columns:1fr auto 1fr; align-items:center;
+  grid-template-rows:auto auto; aspect-ratio:auto; gap:0; background:#111827;
+}
+main #sensory-gallery img.clickable-img {
+  grid-column:1/-1; grid-row:1; height:auto; aspect-ratio:2.03;
+  object-fit:contain; background:#000;
+}
+main #sensory-gallery button, main #sensory-gallery [role=status] {
+  position:static; transform:none; grid-row:2; margin:5px 0;
+}
+main #sensory-gallery button:first-of-type {grid-column:1;justify-self:end}
+main #sensory-gallery button:last-of-type {grid-column:3;justify-self:start}
+main #sensory-gallery [role=status] {grid-column:2;border:0}
 </style>
 </head>
 
@@ -338,16 +354,13 @@ html:not([data-workshop-contrast="high"]) footer a.text-blue-400 { color:#a9d5ff
         <!-- Sensory Tap -->
         <div
           class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col w-full" data-preview="sensory">
-          <div
-            class="h-72 w-full flex gap-2 p-2 border-b border-slate-200 bg-gradient-to-br from-cyan-50 via-teal-50 to-emerald-50">
-            <img
-              class="h-full w-1/2 object-cover object-right rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
-              src="sensorytap.png" alt="Sensory Tap Screenshot 1"
-              onerror="this.onerror=null;this.src='https://placehold.co/300x400/ccfbf1/14b8a6?text=Sensory+Tap';">
-            <img
-              class="h-full w-1/2 object-cover rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
-              src="sensorytap1.png" alt="Sensory Tap Screenshot 2"
-              onerror="this.onerror=null;this.src='https://placehold.co/300x400/ccfbf1/14b8a6?text=Sensory+Tap';">
+          <div id="sensory-gallery" role="group" aria-label="Sensory Tap screenshots" aria-roledescription="carousel">
+            <img class="clickable-img" src="sensory-welcome.webp" alt="Sensory Tap welcome screen with three butterflies above a large red button.">
+            <img class="clickable-img" src="sensory-butterflies.webp" alt="Two glowing butterflies on a black background beside the button settings." hidden>
+            <img class="clickable-img" src="sensory-button.webp" alt="A red button at the bottom of the screen, with its size set to 150% and seven colour choices." hidden>
+            <button type="button" aria-label="Previous Sensory Tap screenshot"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <button type="button" aria-label="Next Sensory Tap screenshot"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 5l7 7-7 7"/></svg></button>
+            <span role="status" aria-atomic="true">1 of 3</span>
           </div>
           <div class="p-6 flex-grow flex flex-col">
             <div class="flex-grow">
@@ -358,7 +371,7 @@ html:not([data-workshop-contrast="high"]) footer a.text-blue-400 { color:#a9d5ff
                 <li><span
                     class="text-xs inline-block bg-cyan-600 text-white px-2 py-1 rounded-full font-semibold">Visual Patterns</span></li>
               </ul>
-              <p class="text-slate-700 mb-4 leading-relaxed">A large colourful touch point on the screen for children to target, creating colourful patterns as feedback on their actions.</p>
+              <p class="text-slate-700 mb-4 leading-relaxed">Tap a large button to make butterflies flutter or bubbles appear. Adjust the button’s colour, size and position to make it easier for children and adults with limited mobility to see and reach.</p>
             </div>
             <a href="https://microswitchers.github.io/SensoryTap/"
               class="mt-4 inline-block bg-teal-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-teal-700 transition-colors text-center">Use
@@ -1487,8 +1500,7 @@ html:not([data-workshop-contrast="high"]) footer a.text-blue-400 { color:#a9d5ff
   </script>
 <script src="./accessibility.js"></script>
 <script>
-(() => {
-  const gallery=document.getElementById('cradle-gallery');
+document.querySelectorAll('#cradle-gallery, #sensory-gallery').forEach(gallery => {
   const photos=[...gallery.querySelectorAll('img')];
   const status=gallery.querySelector('[role=status]');
   let current=0, start=null, swiped=false;
@@ -1525,7 +1537,7 @@ html:not([data-workshop-contrast="high"]) footer a.text-blue-400 { color:#a9d5ff
     if(swiped && e.detail) {e.stopPropagation();e.preventDefault();}
     swiped=false;
   },true);
-})();
+});
 </script>
 <script>
 (() => {
