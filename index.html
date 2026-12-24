@@ -133,6 +133,8 @@
   <link rel="stylesheet" href="./workshop-theme.css?v=visual5">
 <style>
 main#main-content [data-preview="bubble"] > div:first-child {aspect-ratio:2048/1124; background:#18191d;}
+[data-preview="clearline"] { --frame:2.67; }
+@media(max-width:620px) { main [data-preview="clearline"] > div:first-child { display:block; aspect-ratio:auto; } main [data-preview="clearline"] > div:first-child > img { width:100%; height:auto; } main [data-preview="clearline"] > div:first-child > img + img { margin-top:3px; } }
 :is(#cradle-gallery,#sensory-gallery) { position:relative; touch-action:pan-y pinch-zoom; }
 :is(#cradle-gallery,#sensory-gallery) img.clickable-img { width:100%; height:100%; object-position:center; touch-action:pan-y pinch-zoom; }
 :is(#cradle-gallery,#sensory-gallery) img[hidden] { display:none; }
@@ -627,6 +629,34 @@ main #sensory-gallery [role=status] {grid-column:2;border:0}
             <a href="https://microswitchers.github.io/storytap/"
               class="mt-4 inline-block bg-teal-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-teal-700 transition-colors text-center">Use
               Story Tap</a>
+          </div>
+        </div>
+
+        <!-- ClearLine Paper Studio -->
+        <div class="bg-white rounded-xl shadow-md border border-slate-100 overflow-hidden card-hover-effect flex flex-col w-full col-span-full" data-preview="clearline">
+          <div class="h-96 w-full flex gap-2 p-2 border-b border-slate-200 bg-gradient-to-br from-emerald-50 via-teal-50 to-cyan-50">
+            <img
+              class="h-full w-1/2 object-cover rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
+              src="clearline-design.webp" width="1800" height="1350"
+              alt="ClearLine Design Studio showing yellow paper with thick black lines, beside controls for line spacing and thickness">
+            <img
+              class="h-full w-1/2 object-cover rounded-lg clickable-img border border-slate-300 cursor-pointer shadow-sm"
+              src="clearline-write.webp" width="1800" height="1350"
+              alt="ClearLine Write Studio showing a shopping list with large typed words such as Milk and Bread on bold lines">
+          </div>
+          <div class="p-6 flex-grow flex flex-col">
+            <div class="flex-grow">
+              <h3 class="text-xl font-bold text-slate-900 mb-2">ClearLine Paper Studio</h3>
+              <ul class="flex flex-wrap gap-2 mb-2" aria-label="Tags">
+                <li><span class="text-xs inline-block bg-emerald-600 text-white px-2 py-1 rounded-full font-semibold">Literacy</span></li>
+                <li><span class="text-xs inline-block bg-teal-600 text-white px-2 py-1 rounded-full font-semibold">Low vision</span></li>
+                <li><span class="text-xs inline-block bg-cyan-600 text-white px-2 py-1 rounded-full font-semibold">Printable paper</span></li>
+                <li><span class="text-xs inline-block bg-purple-600 text-white px-2 py-1 rounded-full font-semibold">Fillable PDFs</span></li>
+              </ul>
+              <p class="text-slate-700 mb-4 leading-relaxed">ClearLine Paper Studio makes adapted lined, graph and drawing paper for people with low vision, learning or mobility needs. Choose the line spacing, thickness, colours and font, then print the page at its true size.</p>
+              <p class="text-slate-700 mb-4 leading-relaxed">It includes ready-made pages such as handwriting practice, shopping lists, planners and study notes. Pages can also be typed or drawn on in the app, or saved as fillable PDF and ODF documents. It works offline, and papers stay on your own device.</p>
+            </div>
+            <a href="https://microswitchers.github.io/clearlinepaperstudio/" class="mt-4 inline-block bg-emerald-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-emerald-700 transition-colors text-center">Use ClearLine Paper Studio</a>
           </div>
         </div>
       </div>
